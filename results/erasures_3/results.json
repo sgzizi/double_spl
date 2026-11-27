@@ -1,0 +1,3162 @@
+{
+  "settings": {
+    "n_tones": 128,
+    "pilot_count": 12,
+    "delay_window_samples": 12,
+    "outlier_samples": 1,
+    "fit_snr_db": 4.0,
+    "snr_db": [
+      0.0,
+      2.0,
+      4.0,
+      6.0
+    ],
+    "min_spread_ratio": 0.95,
+    "restarts": 7,
+    "proposals_per_restart": 2200,
+    "design_grid": 321,
+    "zzb_grid": 129,
+    "certificate_grid": 16385,
+    "screen_trials": 8192,
+    "screen_grid": 129,
+    "confirm_trials": 80000,
+    "estimator_grid": 385,
+    "channel_trials": 80000,
+    "interference_to_pilot_db": 12.0,
+    "interferer_bandwidth_bins": 16.0,
+    "erasure_width_bins": 24.0,
+    "echo_power_db": -12.0,
+    "echo_delay_samples": [
+      1.5,
+      3.0
+    ]
+  },
+  "erasures": 3,
+  "design": {
+    "minimum_spread": 7538.7777777777765,
+    "methods": {
+      "uniform": {
+        "pilots": [
+          0,
+          12,
+          23,
+          35,
+          46,
+          58,
+          69,
+          81,
+          92,
+          104,
+          115,
+          127
+        ],
+        "spread_worst": 7935.555555555555,
+        "ambiguity_nominal": {
+          "lower": 0.9908992318447768,
+          "upper": 0.9908997843204247,
+          "peak_delay": 0.08687353134155273,
+          "peak_survivors": [
+            0,
+            12,
+            23,
+            35,
+            46,
+            58,
+            69,
+            81,
+            92,
+            104,
+            115,
+            127
+          ]
+        },
+        "ambiguity_erased": {
+          "lower": 0.9942723154666674,
+          "upper": 0.9942728660680346,
+          "peak_delay": 0.08660602569580078,
+          "peak_survivors": [
+            0,
+            23,
+            46,
+            58,
+            69,
+            81,
+            92,
+            104,
+            127
+          ]
+        },
+        "max_binary_pep_bounds": [
+          0.3610049504105218,
+          0.3610113535786508
+        ],
+        "zzb_nominal_delay_mse": 4.306056940224707e-06,
+        "enumeration_max_error": 2.220446049250313e-16
+      },
+      "nominal": {
+        "evaluations": 6856,
+        "search_score": 0.25431035353790643,
+        "pilots": [
+          0,
+          10,
+          34,
+          40,
+          49,
+          57,
+          75,
+          92,
+          100,
+          108,
+          119,
+          127
+        ],
+        "spread_worst": 7844.888888888889,
+        "ambiguity_nominal": {
+          "lower": 0.25438737078588497,
+          "upper": 0.25438952280125626,
+          "peak_delay": 0.010429859161376953,
+          "peak_survivors": [
+            0,
+            10,
+            34,
+            40,
+            49,
+            57,
+            75,
+            92,
+            100,
+            108,
+            119,
+            127
+          ]
+        },
+        "ambiguity_erased": {
+          "lower": 0.6570696158989057,
+          "upper": 0.657070449064049,
+          "peak_delay": 0.055019378662109375,
+          "peak_survivors": [
+            0,
+            34,
+            40,
+            49,
+            57,
+            75,
+            92,
+            108,
+            127
+          ]
+        },
+        "max_binary_pep_bounds": [
+          0.0030567232849670707,
+          0.0030567539167323044
+        ],
+        "zzb_nominal_delay_mse": 2.66536635015861e-07,
+        "enumeration_max_error": 2.220446049250313e-16
+      },
+      "zzb": {
+        "evaluations": 14155,
+        "search_score": 1.7987617568484383e-07,
+        "pilots": [
+          0,
+          1,
+          7,
+          13,
+          30,
+          57,
+          85,
+          106,
+          117,
+          122,
+          126,
+          127
+        ],
+        "spread_worst": 15236.0,
+        "ambiguity_nominal": {
+          "lower": 0.6138636069516149,
+          "upper": 0.6138644987579444,
+          "peak_delay": 0.008929729461669922,
+          "peak_survivors": [
+            0,
+            1,
+            7,
+            13,
+            30,
+            57,
+            85,
+            106,
+            117,
+            122,
+            126,
+            127
+          ]
+        },
+        "ambiguity_erased": {
+          "lower": 0.9355398936209767,
+          "upper": 0.9355404787886219,
+          "peak_delay": 0.008609771728515625,
+          "peak_survivors": [
+            0,
+            1,
+            7,
+            13,
+            106,
+            117,
+            122,
+            126,
+            127
+          ]
+        },
+        "max_binary_pep_bounds": [
+          0.11645942497283727,
+          0.11646048406514033
+        ],
+        "zzb_nominal_delay_mse": 1.7987617568484383e-07,
+        "enumeration_max_error": 3.3306690738754696e-16
+      },
+      "robust": {
+        "evaluations": 7269,
+        "search_score": 0.5846585832271207,
+        "pilots": [
+          0,
+          9,
+          28,
+          41,
+          48,
+          61,
+          69,
+          78,
+          101,
+          107,
+          118,
+          127
+        ],
+        "spread_worst": 7754.0,
+        "ambiguity_nominal": {
+          "lower": 0.284463904053319,
+          "upper": 0.2844658285364895,
+          "peak_delay": 0.017311573028564453,
+          "peak_survivors": [
+            0,
+            9,
+            28,
+            41,
+            48,
+            61,
+            69,
+            78,
+            101,
+            107,
+            118,
+            127
+          ]
+        },
+        "ambiguity_erased": {
+          "lower": 0.5848910473702305,
+          "upper": 0.5848919833520894,
+          "peak_delay": 0.017652511596679688,
+          "peak_survivors": [
+            0,
+            9,
+            48,
+            61,
+            69,
+            101,
+            107,
+            118,
+            127
+          ]
+        },
+        "max_binary_pep_bounds": [
+          0.0012960131654253834,
+          0.0012960274243438903
+        ],
+        "zzb_nominal_delay_mse": 2.700289035868091e-07,
+        "enumeration_max_error": 2.220446049250313e-16
+      }
+    }
+  },
+  "awgn": {
+    "uniform": {
+      "screening": {
+        "masks": 220,
+        "mean_outlier_rate": 0.053363037109375,
+        "max_outlier_rate": 0.0609130859375,
+        "selected_survivors": [
+          0,
+          23,
+          46,
+          69,
+          81,
+          92,
+          104,
+          115,
+          127
+        ]
+      },
+      "erased": {
+        "0.0": {
+          "events": 10766,
+          "trials": 80000,
+          "outlier_rate": 0.134575,
+          "outlier_ci95": [
+            0.13222770744517456,
+            0.1369573849969871
+          ],
+          "rmse_samples": 3.1669616521562127
+        },
+        "2.0": {
+          "events": 6185,
+          "trials": 80000,
+          "outlier_rate": 0.0773125,
+          "outlier_ci95": [
+            0.07548194685421164,
+            0.0791836446122896
+          ],
+          "rmse_samples": 2.8975774608473435
+        },
+        "4.0": {
+          "events": 4900,
+          "trials": 80000,
+          "outlier_rate": 0.06125,
+          "outlier_ci95": [
+            0.05960935559835373,
+            0.06293277837988646
+          ],
+          "rmse_samples": 2.7320400232564674
+        },
+        "6.0": {
+          "events": 4337,
+          "trials": 80000,
+          "outlier_rate": 0.0542125,
+          "outlier_ci95": [
+            0.052664700271590294,
+            0.055803109530859284
+          ],
+          "rmse_samples": 2.581971847202567
+        }
+      },
+      "no_erasures": {
+        "0.0": {
+          "events": 6259,
+          "trials": 80000,
+          "outlier_rate": 0.0782375,
+          "outlier_ci95": [
+            0.07639679839191141,
+            0.08011870424512002
+          ],
+          "rmse_samples": 2.8585101459231392
+        },
+        "2.0": {
+          "events": 4672,
+          "trials": 80000,
+          "outlier_rate": 0.0584,
+          "outlier_ci95": [
+            0.056796144240720714,
+            0.060046263428318314
+          ],
+          "rmse_samples": 2.673300566009665
+        },
+        "4.0": {
+          "events": 4041,
+          "trials": 80000,
+          "outlier_rate": 0.0505125,
+          "outlier_ci95": [
+            0.04901640103901669,
+            0.052051764081312075
+          ],
+          "rmse_samples": 2.4982757450421462
+        },
+        "6.0": {
+          "events": 3385,
+          "trials": 80000,
+          "outlier_rate": 0.0423125,
+          "outlier_ci95": [
+            0.04093941651705594,
+            0.043729536064518564
+          ],
+          "rmse_samples": 2.2870179924015375
+        }
+      }
+    },
+    "nominal": {
+      "screening": {
+        "masks": 220,
+        "mean_outlier_rate": 0.0011430220170454545,
+        "max_outlier_rate": 0.00390625,
+        "selected_survivors": [
+          0,
+          10,
+          34,
+          40,
+          92,
+          100,
+          108,
+          119,
+          127
+        ]
+      },
+      "erased": {
+        "0.0": {
+          "events": 9505,
+          "trials": 80000,
+          "outlier_rate": 0.1188125,
+          "outlier_ci95": [
+            0.11658861327562932,
+            0.12107299286871358
+          ],
+          "rmse_samples": 1.4498840499911938
+        },
+        "2.0": {
+          "events": 2367,
+          "trials": 80000,
+          "outlier_rate": 0.0295875,
+          "outlier_ci95": [
+            0.028435716231686767,
+            0.03078445835529653
+          ],
+          "rmse_samples": 0.6181974374324443
+        },
+        "4.0": {
+          "events": 277,
+          "trials": 80000,
+          "outlier_rate": 0.0034625,
+          "outlier_ci95": [
+            0.0030786065934997713,
+            0.0038940768258060926
+          ],
+          "rmse_samples": 0.1673012446247476
+        },
+        "6.0": {
+          "events": 16,
+          "trials": 80000,
+          "outlier_rate": 0.0002,
+          "outlier_ci95": [
+            0.00012311631838908294,
+            0.0003248804048575417
+          ],
+          "rmse_samples": 0.0621926944283717
+        }
+      },
+      "no_erasures": {
+        "0.0": {
+          "events": 1868,
+          "trials": 80000,
+          "outlier_rate": 0.02335,
+          "outlier_ci95": [
+            0.022326217601230002,
+            0.024419555984475285
+          ],
+          "rmse_samples": 0.8328342095451996
+        },
+        "2.0": {
+          "events": 142,
+          "trials": 80000,
+          "outlier_rate": 0.001775,
+          "outlier_ci95": [
+            0.0015062637332422493,
+            0.0020915817398260775
+          ],
+          "rmse_samples": 0.22720907303039925
+        },
+        "4.0": {
+          "events": 2,
+          "trials": 80000,
+          "outlier_rate": 2.5e-05,
+          "outlier_ci95": [
+            6.855928500057413e-06,
+            9.115760032193364e-05
+          ],
+          "rmse_samples": 0.06916126458596071
+        },
+        "6.0": {
+          "events": 0,
+          "trials": 80000,
+          "outlier_rate": 0.0,
+          "outlier_ci95": [
+            0.0,
+            4.8015929618471984e-05
+          ],
+          "rmse_samples": 0.052570204683924336
+        }
+      }
+    },
+    "zzb": {
+      "screening": {
+        "masks": 220,
+        "mean_outlier_rate": 0.01546630859375,
+        "max_outlier_rate": 0.2061767578125,
+        "selected_survivors": [
+          0,
+          1,
+          7,
+          13,
+          106,
+          117,
+          122,
+          126,
+          127
+        ]
+      },
+      "erased": {
+        "0.0": {
+          "events": 32008,
+          "trials": 80000,
+          "outlier_rate": 0.4001,
+          "outlier_ci95": [
+            0.3967099763313042,
+            0.4034996172514336
+          ],
+          "rmse_samples": 1.5239309139300399
+        },
+        "2.0": {
+          "events": 24230,
+          "trials": 80000,
+          "outlier_rate": 0.302875,
+          "outlier_ci95": [
+            0.2997004022880219,
+            0.3060685279922302
+          ],
+          "rmse_samples": 0.8648950691258541
+        },
+        "4.0": {
+          "events": 16631,
+          "trials": 80000,
+          "outlier_rate": 0.2078875,
+          "outlier_ci95": [
+            0.2050895883481127,
+            0.2107134637583687
+          ],
+          "rmse_samples": 0.5405110916317395
+        },
+        "6.0": {
+          "events": 9582,
+          "trials": 80000,
+          "outlier_rate": 0.119775,
+          "outlier_ci95": [
+            0.11754323411789608,
+            0.12204327959578232
+          ],
+          "rmse_samples": 0.3876543602970105
+        }
+      },
+      "no_erasures": {
+        "0.0": {
+          "events": 5240,
+          "trials": 80000,
+          "outlier_rate": 0.0655,
+          "outlier_ci95": [
+            0.06380637223627264,
+            0.06723535360656582
+          ],
+          "rmse_samples": 1.0153601302579112
+        },
+        "2.0": {
+          "events": 968,
+          "trials": 80000,
+          "outlier_rate": 0.0121,
+          "outlier_ci95": [
+            0.011365461564441211,
+            0.012881392379680496
+          ],
+          "rmse_samples": 0.3466109593792343
+        },
+        "4.0": {
+          "events": 81,
+          "trials": 80000,
+          "outlier_rate": 0.0010125,
+          "outlier_ci95": [
+            0.000814781755546801,
+            0.0012581369418141935
+          ],
+          "rmse_samples": 0.08608600861552929
+        },
+        "6.0": {
+          "events": 4,
+          "trials": 80000,
+          "outlier_rate": 5e-05,
+          "outlier_ci95": [
+            1.9444189903683774e-05,
+            0.00012856693812182636
+          ],
+          "rmse_samples": 0.04308152124355188
+        }
+      }
+    },
+    "robust": {
+      "screening": {
+        "masks": 220,
+        "mean_outlier_rate": 0.0012251420454545455,
+        "max_outlier_rate": 0.0030517578125,
+        "selected_survivors": [
+          0,
+          9,
+          28,
+          41,
+          48,
+          101,
+          107,
+          118,
+          127
+        ]
+      },
+      "erased": {
+        "0.0": {
+          "events": 9203,
+          "trials": 80000,
+          "outlier_rate": 0.1150375,
+          "outlier_ci95": [
+            0.11284497793251716,
+            0.11726699073209434
+          ],
+          "rmse_samples": 1.5061417863456272
+        },
+        "2.0": {
+          "events": 2124,
+          "trials": 80000,
+          "outlier_rate": 0.02655,
+          "outlier_ci95": [
+            0.025458510014186565,
+            0.027686956269569164
+          ],
+          "rmse_samples": 0.6403883553566802
+        },
+        "4.0": {
+          "events": 190,
+          "trials": 80000,
+          "outlier_rate": 0.002375,
+          "outlier_ci95": [
+            0.0020607550313473623,
+            0.0027370328226054216
+          ],
+          "rmse_samples": 0.16797211980105065
+        },
+        "6.0": {
+          "events": 5,
+          "trials": 80000,
+          "outlier_rate": 6.25e-05,
+          "outlier_ci95": [
+            2.6696550303298823e-05,
+            0.00014631337732397086
+          ],
+          "rmse_samples": 0.05435001374554325
+        }
+      },
+      "no_erasures": {
+        "0.0": {
+          "events": 1838,
+          "trials": 80000,
+          "outlier_rate": 0.022975,
+          "outlier_ci95": [
+            0.021959470701574724,
+            0.02403633889607778
+          ],
+          "rmse_samples": 0.8067394375498985
+        },
+        "2.0": {
+          "events": 124,
+          "trials": 80000,
+          "outlier_rate": 0.00155,
+          "outlier_ci95": [
+            0.0013002875151511832,
+            0.0018475795650854713
+          ],
+          "rmse_samples": 0.21923559249652097
+        },
+        "4.0": {
+          "events": 2,
+          "trials": 80000,
+          "outlier_rate": 2.5e-05,
+          "outlier_ci95": [
+            6.855928500057413e-06,
+            9.115760032193364e-05
+          ],
+          "rmse_samples": 0.0758334097028137
+        },
+        "6.0": {
+          "events": 0,
+          "trials": 80000,
+          "outlier_rate": 0.0,
+          "outlier_ci95": [
+            0.0,
+            4.8015929618471984e-05
+          ],
+          "rmse_samples": 0.05297860940326697
+        }
+      }
+    }
+  },
+  "channels": [
+    {
+      "scenario": "clean",
+      "pattern": "uniform",
+      "snr_db": 0.0,
+      "trials": 80000,
+      "outlier_count": 6164,
+      "outlier_rate": 0.07705,
+      "rmse_samples": 2.844131433710033,
+      "mean_erased": 0.0,
+      "max_erased": 0,
+      "fraction_over_budget": 0.0,
+      "fewer_than_two_pilots": 0,
+      "by_erasure_count": [
+        {
+          "erased": 0,
+          "trials": 80000,
+          "outlier_count": 6164,
+          "outlier_rate": 0.07705,
+          "rmse_samples": 2.844131433710033
+        }
+      ],
+      "reference_pattern": "zzb",
+      "reference_only_outliers": 5007,
+      "pattern_only_outliers": 5756,
+      "outlier_ci95": [
+        0.07522234093613234,
+        0.07891827573873192
+      ]
+    },
+    {
+      "scenario": "clean",
+      "pattern": "uniform",
+      "snr_db": 2.0,
+      "trials": 80000,
+      "outlier_count": 4577,
+      "outlier_rate": 0.0572125,
+      "rmse_samples": 2.6434988301941424,
+      "mean_erased": 0.0,
+      "max_erased": 0,
+      "fraction_over_budget": 0.0,
+      "fewer_than_two_pilots": 0,
+      "by_erasure_count": [
+        {
+          "erased": 0,
+          "trials": 80000,
+          "outlier_count": 4577,
+          "outlier_rate": 0.0572125,
+          "rmse_samples": 2.6434988301941424
+        }
+      ],
+      "reference_pattern": "zzb",
+      "reference_only_outliers": 952,
+      "pattern_only_outliers": 4537,
+      "outlier_ci95": [
+        0.05562429066491398,
+        0.05884323104195789
+      ]
+    },
+    {
+      "scenario": "clean",
+      "pattern": "uniform",
+      "snr_db": 4.0,
+      "trials": 80000,
+      "outlier_count": 3920,
+      "outlier_rate": 0.049,
+      "rmse_samples": 2.460331846968132,
+      "mean_erased": 0.0,
+      "max_erased": 0,
+      "fraction_over_budget": 0.0,
+      "fewer_than_two_pilots": 0,
+      "by_erasure_count": [
+        {
+          "erased": 0,
+          "trials": 80000,
+          "outlier_count": 3920,
+          "outlier_rate": 0.049,
+          "rmse_samples": 2.460331846968132
+        }
+      ],
+      "reference_pattern": "zzb",
+      "reference_only_outliers": 79,
+      "pattern_only_outliers": 3917,
+      "outlier_ci95": [
+        0.04752567281427612,
+        0.05051763755423975
+      ]
+    },
+    {
+      "scenario": "clean",
+      "pattern": "uniform",
+      "snr_db": 6.0,
+      "trials": 80000,
+      "outlier_count": 3339,
+      "outlier_rate": 0.0417375,
+      "rmse_samples": 2.2708865507966536,
+      "mean_erased": 0.0,
+      "max_erased": 0,
+      "fraction_over_budget": 0.0,
+      "fewer_than_two_pilots": 0,
+      "by_erasure_count": [
+        {
+          "erased": 0,
+          "trials": 80000,
+          "outlier_count": 3339,
+          "outlier_rate": 0.0417375,
+          "rmse_samples": 2.2708865507966536
+        }
+      ],
+      "reference_pattern": "zzb",
+      "reference_only_outliers": 2,
+      "pattern_only_outliers": 3339,
+      "outlier_ci95": [
+        0.04037353695341909,
+        0.04314547084647447
+      ]
+    },
+    {
+      "scenario": "clean",
+      "pattern": "nominal",
+      "snr_db": 0.0,
+      "trials": 80000,
+      "outlier_count": 1978,
+      "outlier_rate": 0.024725,
+      "rmse_samples": 0.8412146577692087,
+      "mean_erased": 0.0,
+      "max_erased": 0,
+      "fraction_over_budget": 0.0,
+      "fewer_than_two_pilots": 0,
+      "by_erasure_count": [
+        {
+          "erased": 0,
+          "trials": 80000,
+          "outlier_count": 1978,
+          "outlier_rate": 0.024725,
+          "rmse_samples": 0.8412146577692087
+        }
+      ],
+      "reference_pattern": "zzb",
+      "reference_only_outliers": 5136,
+      "pattern_only_outliers": 1699,
+      "outlier_ci95": [
+        0.02367154883541478,
+        0.02582409270648406
+      ]
+    },
+    {
+      "scenario": "clean",
+      "pattern": "nominal",
+      "snr_db": 2.0,
+      "trials": 80000,
+      "outlier_count": 140,
+      "outlier_rate": 0.00175,
+      "rmse_samples": 0.2336334103859092,
+      "mean_erased": 0.0,
+      "max_erased": 0,
+      "fraction_over_budget": 0.0,
+      "fewer_than_two_pilots": 0,
+      "by_erasure_count": [
+        {
+          "erased": 0,
+          "trials": 80000,
+          "outlier_count": 140,
+          "outlier_rate": 0.00175,
+          "rmse_samples": 0.2336334103859092
+        }
+      ],
+      "reference_pattern": "zzb",
+      "reference_only_outliers": 983,
+      "pattern_only_outliers": 131,
+      "outlier_ci95": [
+        0.0014833156390360515,
+        0.0020645322348287563
+      ]
+    },
+    {
+      "scenario": "clean",
+      "pattern": "nominal",
+      "snr_db": 4.0,
+      "trials": 80000,
+      "outlier_count": 2,
+      "outlier_rate": 2.5e-05,
+      "rmse_samples": 0.07274671709038075,
+      "mean_erased": 0.0,
+      "max_erased": 0,
+      "fraction_over_budget": 0.0,
+      "fewer_than_two_pilots": 0,
+      "by_erasure_count": [
+        {
+          "erased": 0,
+          "trials": 80000,
+          "outlier_count": 2,
+          "outlier_rate": 2.5e-05,
+          "rmse_samples": 0.07274671709038075
+        }
+      ],
+      "reference_pattern": "zzb",
+      "reference_only_outliers": 82,
+      "pattern_only_outliers": 2,
+      "outlier_ci95": [
+        6.855928500057413e-06,
+        9.115760032193364e-05
+      ]
+    },
+    {
+      "scenario": "clean",
+      "pattern": "nominal",
+      "snr_db": 6.0,
+      "trials": 80000,
+      "outlier_count": 0,
+      "outlier_rate": 0.0,
+      "rmse_samples": 0.0528637355016682,
+      "mean_erased": 0.0,
+      "max_erased": 0,
+      "fraction_over_budget": 0.0,
+      "fewer_than_two_pilots": 0,
+      "by_erasure_count": [
+        {
+          "erased": 0,
+          "trials": 80000,
+          "outlier_count": 0,
+          "outlier_rate": 0.0,
+          "rmse_samples": 0.0528637355016682
+        }
+      ],
+      "reference_pattern": "zzb",
+      "reference_only_outliers": 2,
+      "pattern_only_outliers": 0,
+      "outlier_ci95": [
+        0.0,
+        4.8015929618471984e-05
+      ]
+    },
+    {
+      "scenario": "clean",
+      "pattern": "zzb",
+      "snr_db": 0.0,
+      "trials": 80000,
+      "outlier_count": 5415,
+      "outlier_rate": 0.0676875,
+      "rmse_samples": 1.0357443734743783,
+      "mean_erased": 0.0,
+      "max_erased": 0,
+      "fraction_over_budget": 0.0,
+      "fewer_than_two_pilots": 0,
+      "by_erasure_count": [
+        {
+          "erased": 0,
+          "trials": 80000,
+          "outlier_count": 5415,
+          "outlier_rate": 0.0676875,
+          "rmse_samples": 1.0357443734743783
+        }
+      ],
+      "reference_pattern": "zzb",
+      "reference_only_outliers": 0,
+      "pattern_only_outliers": 0,
+      "outlier_ci95": [
+        0.06596741916477766,
+        0.0694490966083687
+      ]
+    },
+    {
+      "scenario": "clean",
+      "pattern": "zzb",
+      "snr_db": 2.0,
+      "trials": 80000,
+      "outlier_count": 992,
+      "outlier_rate": 0.0124,
+      "rmse_samples": 0.35764166439992046,
+      "mean_erased": 0.0,
+      "max_erased": 0,
+      "fraction_over_budget": 0.0,
+      "fewer_than_two_pilots": 0,
+      "by_erasure_count": [
+        {
+          "erased": 0,
+          "trials": 80000,
+          "outlier_count": 992,
+          "outlier_rate": 0.0124,
+          "rmse_samples": 0.35764166439992046
+        }
+      ],
+      "reference_pattern": "zzb",
+      "reference_only_outliers": 0,
+      "pattern_only_outliers": 0,
+      "outlier_ci95": [
+        0.011656234135469882,
+        0.01319059099909405
+      ]
+    },
+    {
+      "scenario": "clean",
+      "pattern": "zzb",
+      "snr_db": 4.0,
+      "trials": 80000,
+      "outlier_count": 82,
+      "outlier_rate": 0.001025,
+      "rmse_samples": 0.09597764702781442,
+      "mean_erased": 0.0,
+      "max_erased": 0,
+      "fraction_over_budget": 0.0,
+      "fewer_than_two_pilots": 0,
+      "by_erasure_count": [
+        {
+          "erased": 0,
+          "trials": 80000,
+          "outlier_count": 82,
+          "outlier_rate": 0.001025,
+          "rmse_samples": 0.09597764702781442
+        }
+      ],
+      "reference_pattern": "zzb",
+      "reference_only_outliers": 0,
+      "pattern_only_outliers": 0,
+      "outlier_ci95": [
+        0.0008259343041895636,
+        0.0012719831927731908
+      ]
+    },
+    {
+      "scenario": "clean",
+      "pattern": "zzb",
+      "snr_db": 6.0,
+      "trials": 80000,
+      "outlier_count": 2,
+      "outlier_rate": 2.5e-05,
+      "rmse_samples": 0.04276537785324158,
+      "mean_erased": 0.0,
+      "max_erased": 0,
+      "fraction_over_budget": 0.0,
+      "fewer_than_two_pilots": 0,
+      "by_erasure_count": [
+        {
+          "erased": 0,
+          "trials": 80000,
+          "outlier_count": 2,
+          "outlier_rate": 2.5e-05,
+          "rmse_samples": 0.04276537785324158
+        }
+      ],
+      "reference_pattern": "zzb",
+      "reference_only_outliers": 0,
+      "pattern_only_outliers": 0,
+      "outlier_ci95": [
+        6.855928500057413e-06,
+        9.115760032193364e-05
+      ]
+    },
+    {
+      "scenario": "clean",
+      "pattern": "robust",
+      "snr_db": 0.0,
+      "trials": 80000,
+      "outlier_count": 1896,
+      "outlier_rate": 0.0237,
+      "rmse_samples": 0.8148449581585611,
+      "mean_erased": 0.0,
+      "max_erased": 0,
+      "fraction_over_budget": 0.0,
+      "fewer_than_two_pilots": 0,
+      "by_erasure_count": [
+        {
+          "erased": 0,
+          "trials": 80000,
+          "outlier_count": 1896,
+          "outlier_rate": 0.0237,
+          "rmse_samples": 0.8148449581585611
+        }
+      ],
+      "reference_pattern": "zzb",
+      "reference_only_outliers": 5256,
+      "pattern_only_outliers": 1737,
+      "outlier_ci95": [
+        0.022668578518674574,
+        0.024777161455879982
+      ]
+    },
+    {
+      "scenario": "clean",
+      "pattern": "robust",
+      "snr_db": 2.0,
+      "trials": 80000,
+      "outlier_count": 133,
+      "outlier_rate": 0.0016625,
+      "rmse_samples": 0.23141549291094593,
+      "mean_erased": 0.0,
+      "max_erased": 0,
+      "fraction_over_budget": 0.0,
+      "fewer_than_two_pilots": 0,
+      "by_erasure_count": [
+        {
+          "erased": 0,
+          "trials": 80000,
+          "outlier_count": 133,
+          "outlier_rate": 0.0016625,
+          "rmse_samples": 0.23141549291094593
+        }
+      ],
+      "reference_pattern": "zzb",
+      "reference_only_outliers": 989,
+      "pattern_only_outliers": 130,
+      "outlier_ci95": [
+        0.0014031150124981298,
+        0.0019697412641543604
+      ]
+    },
+    {
+      "scenario": "clean",
+      "pattern": "robust",
+      "snr_db": 4.0,
+      "trials": 80000,
+      "outlier_count": 1,
+      "outlier_rate": 1.25e-05,
+      "rmse_samples": 0.0695071936619537,
+      "mean_erased": 0.0,
+      "max_erased": 0,
+      "fraction_over_budget": 0.0,
+      "fewer_than_two_pilots": 0,
+      "by_erasure_count": [
+        {
+          "erased": 0,
+          "trials": 80000,
+          "outlier_count": 1,
+          "outlier_rate": 1.25e-05,
+          "rmse_samples": 0.0695071936619537
+        }
+      ],
+      "reference_pattern": "zzb",
+      "reference_only_outliers": 82,
+      "pattern_only_outliers": 1,
+      "outlier_ci95": [
+        2.206560344545902e-06,
+        7.080816887568563e-05
+      ]
+    },
+    {
+      "scenario": "clean",
+      "pattern": "robust",
+      "snr_db": 6.0,
+      "trials": 80000,
+      "outlier_count": 0,
+      "outlier_rate": 0.0,
+      "rmse_samples": 0.053031661099167654,
+      "mean_erased": 0.0,
+      "max_erased": 0,
+      "fraction_over_budget": 0.0,
+      "fewer_than_two_pilots": 0,
+      "by_erasure_count": [
+        {
+          "erased": 0,
+          "trials": 80000,
+          "outlier_count": 0,
+          "outlier_rate": 0.0,
+          "rmse_samples": 0.053031661099167654
+        }
+      ],
+      "reference_pattern": "zzb",
+      "reference_only_outliers": 2,
+      "pattern_only_outliers": 0,
+      "outlier_ci95": [
+        0.0,
+        4.8015929618471984e-05
+      ]
+    },
+    {
+      "scenario": "narrowband",
+      "pattern": "uniform",
+      "snr_db": 0.0,
+      "trials": 80000,
+      "outlier_count": 8583,
+      "outlier_rate": 0.1072875,
+      "rmse_samples": 2.9743475776860064,
+      "mean_erased": 2.0882875,
+      "max_erased": 3,
+      "fraction_over_budget": 0.0,
+      "fewer_than_two_pilots": 0,
+      "by_erasure_count": [
+        {
+          "erased": 2,
+          "trials": 72937,
+          "outlier_count": 7703,
+          "outlier_rate": 0.10561169228238068,
+          "rmse_samples": 2.9690873516745864
+        },
+        {
+          "erased": 3,
+          "trials": 7063,
+          "outlier_count": 880,
+          "outlier_rate": 0.12459294917174005,
+          "rmse_samples": 3.0281336456789614
+        }
+      ],
+      "reference_pattern": "zzb",
+      "reference_only_outliers": 9323,
+      "pattern_only_outliers": 7528,
+      "outlier_ci95": [
+        0.10516178841352491,
+        0.10945092449799568
+      ]
+    },
+    {
+      "scenario": "narrowband",
+      "pattern": "uniform",
+      "snr_db": 2.0,
+      "trials": 80000,
+      "outlier_count": 5162,
+      "outlier_rate": 0.064525,
+      "rmse_samples": 2.723025179864949,
+      "mean_erased": 2.0882875,
+      "max_erased": 3,
+      "fraction_over_budget": 0.0,
+      "fewer_than_two_pilots": 0,
+      "by_erasure_count": [
+        {
+          "erased": 2,
+          "trials": 72937,
+          "outlier_count": 4685,
+          "outlier_rate": 0.0642335165965148,
+          "rmse_samples": 2.7224471672704484
+        },
+        {
+          "erased": 3,
+          "trials": 7063,
+          "outlier_count": 477,
+          "outlier_rate": 0.06753504176695455,
+          "rmse_samples": 2.728986943251988
+        }
+      ],
+      "reference_pattern": "zzb",
+      "reference_only_outliers": 2945,
+      "pattern_only_outliers": 4986,
+      "outlier_ci95": [
+        0.06284333758777366,
+        0.06624848188612756
+      ]
+    },
+    {
+      "scenario": "narrowband",
+      "pattern": "uniform",
+      "snr_db": 4.0,
+      "trials": 80000,
+      "outlier_count": 4240,
+      "outlier_rate": 0.053,
+      "rmse_samples": 2.5537701678943994,
+      "mean_erased": 2.0882875,
+      "max_erased": 3,
+      "fraction_over_budget": 0.0,
+      "fewer_than_two_pilots": 0,
+      "by_erasure_count": [
+        {
+          "erased": 2,
+          "trials": 72937,
+          "outlier_count": 3866,
+          "outlier_rate": 0.05300464784677187,
+          "rmse_samples": 2.5544537919317194
+        },
+        {
+          "erased": 3,
+          "trials": 7063,
+          "outlier_count": 374,
+          "outlier_rate": 0.05295200339798952,
+          "rmse_samples": 2.546699902092441
+        }
+      ],
+      "reference_pattern": "zzb",
+      "reference_only_outliers": 524,
+      "pattern_only_outliers": 4209,
+      "outlier_ci95": [
+        0.051468907746640015,
+        0.05457401849443889
+      ]
+    },
+    {
+      "scenario": "narrowband",
+      "pattern": "uniform",
+      "snr_db": 6.0,
+      "trials": 80000,
+      "outlier_count": 3607,
+      "outlier_rate": 0.0450875,
+      "rmse_samples": 2.359903237195511,
+      "mean_erased": 2.0882875,
+      "max_erased": 3,
+      "fraction_over_budget": 0.0,
+      "fewer_than_two_pilots": 0,
+      "by_erasure_count": [
+        {
+          "erased": 2,
+          "trials": 72937,
+          "outlier_count": 3289,
+          "outlier_rate": 0.045093711010872395,
+          "rmse_samples": 2.3601336261640813
+        },
+        {
+          "erased": 3,
+          "trials": 7063,
+          "outlier_count": 318,
+          "outlier_rate": 0.0450233611779697,
+          "rmse_samples": 2.357522778429198
+        }
+      ],
+      "reference_pattern": "zzb",
+      "reference_only_outliers": 33,
+      "pattern_only_outliers": 3603,
+      "outlier_ci95": [
+        0.043671363702220564,
+        0.04654732239094456
+      ]
+    },
+    {
+      "scenario": "narrowband",
+      "pattern": "nominal",
+      "snr_db": 0.0,
+      "trials": 80000,
+      "outlier_count": 5130,
+      "outlier_rate": 0.064125,
+      "rmse_samples": 1.2758851150988133,
+      "mean_erased": 2.0261875,
+      "max_erased": 4,
+      "fraction_over_budget": 0.0093875,
+      "fewer_than_two_pilots": 0,
+      "by_erasure_count": [
+        {
+          "erased": 1,
+          "trials": 21427,
+          "outlier_count": 860,
+          "outlier_rate": 0.04013627666028842,
+          "rmse_samples": 1.0451798242346755
+        },
+        {
+          "erased": 2,
+          "trials": 35802,
+          "outlier_count": 2163,
+          "outlier_rate": 0.06041561923914865,
+          "rmse_samples": 1.212153311513927
+        },
+        {
+          "erased": 3,
+          "trials": 22020,
+          "outlier_count": 1986,
+          "outlier_rate": 0.09019073569482289,
+          "rmse_samples": 1.5411726870758333
+        },
+        {
+          "erased": 4,
+          "trials": 751,
+          "outlier_count": 121,
+          "outlier_rate": 0.1611185086551265,
+          "rmse_samples": 1.597733956875217
+        }
+      ],
+      "reference_pattern": "zzb",
+      "reference_only_outliers": 9320,
+      "pattern_only_outliers": 4072,
+      "outlier_ci95": [
+        0.062448278433172306,
+        0.0658435794534726
+      ]
+    },
+    {
+      "scenario": "narrowband",
+      "pattern": "nominal",
+      "snr_db": 2.0,
+      "trials": 80000,
+      "outlier_count": 821,
+      "outlier_rate": 0.0102625,
+      "rmse_samples": 0.4957027367627743,
+      "mean_erased": 2.0261875,
+      "max_erased": 4,
+      "fraction_over_budget": 0.0093875,
+      "fewer_than_two_pilots": 0,
+      "by_erasure_count": [
+        {
+          "erased": 1,
+          "trials": 21427,
+          "outlier_count": 91,
+          "outlier_rate": 0.004246978111728194,
+          "rmse_samples": 0.33969153850911643
+        },
+        {
+          "erased": 2,
+          "trials": 35802,
+          "outlier_count": 307,
+          "outlier_rate": 0.008574939947488968,
+          "rmse_samples": 0.44665801941086297
+        },
+        {
+          "erased": 3,
+          "trials": 22020,
+          "outlier_count": 376,
+          "outlier_rate": 0.017075386012715712,
+          "rmse_samples": 0.6558990061464042
+        },
+        {
+          "erased": 4,
+          "trials": 751,
+          "outlier_count": 47,
+          "outlier_rate": 0.06258322237017311,
+          "rmse_samples": 0.8708368494306906
+        }
+      ],
+      "reference_pattern": "zzb",
+      "reference_only_outliers": 3045,
+      "pattern_only_outliers": 745,
+      "outlier_ci95": [
+        0.009587259552185678,
+        0.010984770850477376
+      ]
+    },
+    {
+      "scenario": "narrowband",
+      "pattern": "nominal",
+      "snr_db": 4.0,
+      "trials": 80000,
+      "outlier_count": 51,
+      "outlier_rate": 0.0006375,
+      "rmse_samples": 0.13122975123789932,
+      "mean_erased": 2.0261875,
+      "max_erased": 4,
+      "fraction_over_budget": 0.0093875,
+      "fewer_than_two_pilots": 0,
+      "by_erasure_count": [
+        {
+          "erased": 1,
+          "trials": 21427,
+          "outlier_count": 2,
+          "outlier_rate": 9.334017827974051e-05,
+          "rmse_samples": 0.08633425450715826
+        },
+        {
+          "erased": 2,
+          "trials": 35802,
+          "outlier_count": 16,
+          "outlier_rate": 0.0004469024076867214,
+          "rmse_samples": 0.10950512275666471
+        },
+        {
+          "erased": 3,
+          "trials": 22020,
+          "outlier_count": 23,
+          "outlier_rate": 0.001044504995458674,
+          "rmse_samples": 0.18162353032190623
+        },
+        {
+          "erased": 4,
+          "trials": 751,
+          "outlier_count": 10,
+          "outlier_rate": 0.013315579227696404,
+          "rmse_samples": 0.2880215317209614
+        }
+      ],
+      "reference_pattern": "zzb",
+      "reference_only_outliers": 554,
+      "pattern_only_outliers": 50,
+      "outlier_ci95": [
+        0.00048493966832597755,
+        0.0008380150409822311
+      ]
+    },
+    {
+      "scenario": "narrowband",
+      "pattern": "nominal",
+      "snr_db": 6.0,
+      "trials": 80000,
+      "outlier_count": 3,
+      "outlier_rate": 3.75e-05,
+      "rmse_samples": 0.05921903992098495,
+      "mean_erased": 2.0261875,
+      "max_erased": 4,
+      "fraction_over_budget": 0.0093875,
+      "fewer_than_two_pilots": 0,
+      "by_erasure_count": [
+        {
+          "erased": 1,
+          "trials": 21427,
+          "outlier_count": 0,
+          "outlier_rate": 0.0,
+          "rmse_samples": 0.05578323783801852
+        },
+        {
+          "erased": 2,
+          "trials": 35802,
+          "outlier_count": 1,
+          "outlier_rate": 2.7931400480420088e-05,
+          "rmse_samples": 0.058927738362454574
+        },
+        {
+          "erased": 3,
+          "trials": 22020,
+          "outlier_count": 1,
+          "outlier_rate": 4.541326067211626e-05,
+          "rmse_samples": 0.06233395522504941
+        },
+        {
+          "erased": 4,
+          "trials": 751,
+          "outlier_count": 1,
+          "outlier_rate": 0.0013315579227696406,
+          "rmse_samples": 0.0729337998104435
+        }
+      ],
+      "reference_pattern": "zzb",
+      "reference_only_outliers": 37,
+      "pattern_only_outliers": 3,
+      "outlier_ci95": [
+        1.2753464199884204e-05,
+        0.00011025886422386637
+      ]
+    },
+    {
+      "scenario": "narrowband",
+      "pattern": "zzb",
+      "snr_db": 0.0,
+      "trials": 80000,
+      "outlier_count": 10378,
+      "outlier_rate": 0.129725,
+      "rmse_samples": 1.443658101031217,
+      "mean_erased": 1.49005,
+      "max_erased": 5,
+      "fraction_over_budget": 0.0815125,
+      "fewer_than_two_pilots": 0,
+      "by_erasure_count": [
+        {
+          "erased": 0,
+          "trials": 4989,
+          "outlier_count": 337,
+          "outlier_rate": 0.06754860693525756,
+          "rmse_samples": 1.080658785348618
+        },
+        {
+          "erased": 1,
+          "trials": 50373,
+          "outlier_count": 6224,
+          "outlier_rate": 0.12355825541460703,
+          "rmse_samples": 1.2084831850103792
+        },
+        {
+          "erased": 2,
+          "trials": 13788,
+          "outlier_count": 1958,
+          "outlier_rate": 0.1420075427908326,
+          "rmse_samples": 1.681890241548516
+        },
+        {
+          "erased": 3,
+          "trials": 4329,
+          "outlier_count": 681,
+          "outlier_rate": 0.1573111573111573,
+          "rmse_samples": 2.0733301809618196
+        },
+        {
+          "erased": 4,
+          "trials": 4337,
+          "outlier_count": 717,
+          "outlier_rate": 0.1653216509107678,
+          "rmse_samples": 2.0235861276899825
+        },
+        {
+          "erased": 5,
+          "trials": 2184,
+          "outlier_count": 461,
+          "outlier_rate": 0.21108058608058608,
+          "rmse_samples": 2.3408876584974694
+        }
+      ],
+      "reference_pattern": "zzb",
+      "reference_only_outliers": 0,
+      "pattern_only_outliers": 0,
+      "outlier_ci95": [
+        0.12741444431500076,
+        0.1320711138816782
+      ]
+    },
+    {
+      "scenario": "narrowband",
+      "pattern": "zzb",
+      "snr_db": 2.0,
+      "trials": 80000,
+      "outlier_count": 3121,
+      "outlier_rate": 0.0390125,
+      "rmse_samples": 0.6976556181139675,
+      "mean_erased": 1.49005,
+      "max_erased": 5,
+      "fraction_over_budget": 0.0815125,
+      "fewer_than_two_pilots": 0,
+      "by_erasure_count": [
+        {
+          "erased": 0,
+          "trials": 4989,
+          "outlier_count": 61,
+          "outlier_rate": 0.012226899178192023,
+          "rmse_samples": 0.32691004402269364
+        },
+        {
+          "erased": 1,
+          "trials": 50373,
+          "outlier_count": 1823,
+          "outlier_rate": 0.036190022432652416,
+          "rmse_samples": 0.49174621421967696
+        },
+        {
+          "erased": 2,
+          "trials": 13788,
+          "outlier_count": 579,
+          "outlier_rate": 0.04199303742384682,
+          "rmse_samples": 0.827025137376821
+        },
+        {
+          "erased": 3,
+          "trials": 4329,
+          "outlier_count": 200,
+          "outlier_rate": 0.0462000462000462,
+          "rmse_samples": 1.192716847532356
+        },
+        {
+          "erased": 4,
+          "trials": 4337,
+          "outlier_count": 250,
+          "outlier_rate": 0.057643532395665206,
+          "rmse_samples": 1.1081781299026223
+        },
+        {
+          "erased": 5,
+          "trials": 2184,
+          "outlier_count": 208,
+          "outlier_rate": 0.09523809523809523,
+          "rmse_samples": 1.5590898108270852
+        }
+      ],
+      "reference_pattern": "zzb",
+      "reference_only_outliers": 0,
+      "pattern_only_outliers": 0,
+      "outlier_ci95": [
+        0.0376927583149457,
+        0.04037651117176427
+      ]
+    },
+    {
+      "scenario": "narrowband",
+      "pattern": "zzb",
+      "snr_db": 4.0,
+      "trials": 80000,
+      "outlier_count": 555,
+      "outlier_rate": 0.0069375,
+      "rmse_samples": 0.27337341907332074,
+      "mean_erased": 1.49005,
+      "max_erased": 5,
+      "fraction_over_budget": 0.0815125,
+      "fewer_than_two_pilots": 0,
+      "by_erasure_count": [
+        {
+          "erased": 0,
+          "trials": 4989,
+          "outlier_count": 7,
+          "outlier_rate": 0.0014030867909400682,
+          "rmse_samples": 0.07272106499529907
+        },
+        {
+          "erased": 1,
+          "trials": 50373,
+          "outlier_count": 325,
+          "outlier_rate": 0.006451869056836004,
+          "rmse_samples": 0.1528474255791808
+        },
+        {
+          "erased": 2,
+          "trials": 13788,
+          "outlier_count": 87,
+          "outlier_rate": 0.006309834638816362,
+          "rmse_samples": 0.2502428483607605
+        },
+        {
+          "erased": 3,
+          "trials": 4329,
+          "outlier_count": 43,
+          "outlier_rate": 0.009933009933009933,
+          "rmse_samples": 0.6121393605867439
+        },
+        {
+          "erased": 4,
+          "trials": 4337,
+          "outlier_count": 38,
+          "outlier_rate": 0.008761816924141111,
+          "rmse_samples": 0.4266221531393373
+        },
+        {
+          "erased": 5,
+          "trials": 2184,
+          "outlier_count": 55,
+          "outlier_rate": 0.025183150183150184,
+          "rmse_samples": 0.8288803341128481
+        }
+      ],
+      "reference_pattern": "zzb",
+      "reference_only_outliers": 0,
+      "pattern_only_outliers": 0,
+      "outlier_ci95": [
+        0.006385536029791165,
+        0.00753681367880385
+      ]
+    },
+    {
+      "scenario": "narrowband",
+      "pattern": "zzb",
+      "snr_db": 6.0,
+      "trials": 80000,
+      "outlier_count": 37,
+      "outlier_rate": 0.0004625,
+      "rmse_samples": 0.08243651319064406,
+      "mean_erased": 1.49005,
+      "max_erased": 5,
+      "fraction_over_budget": 0.0815125,
+      "fewer_than_two_pilots": 0,
+      "by_erasure_count": [
+        {
+          "erased": 0,
+          "trials": 4989,
+          "outlier_count": 0,
+          "outlier_rate": 0.0,
+          "rmse_samples": 0.042776441581669454
+        },
+        {
+          "erased": 1,
+          "trials": 50373,
+          "outlier_count": 26,
+          "outlier_rate": 0.0005161495245468803,
+          "rmse_samples": 0.05047431789438292
+        },
+        {
+          "erased": 2,
+          "trials": 13788,
+          "outlier_count": 5,
+          "outlier_rate": 0.0003626341746446185,
+          "rmse_samples": 0.08495534029723248
+        },
+        {
+          "erased": 3,
+          "trials": 4329,
+          "outlier_count": 3,
+          "outlier_rate": 0.000693000693000693,
+          "rmse_samples": 0.21452272790671853
+        },
+        {
+          "erased": 4,
+          "trials": 4337,
+          "outlier_count": 1,
+          "outlier_rate": 0.00023057412958266084,
+          "rmse_samples": 0.09965858539754804
+        },
+        {
+          "erased": 5,
+          "trials": 2184,
+          "outlier_count": 2,
+          "outlier_rate": 0.0009157509157509158,
+          "rmse_samples": 0.1717071118646285
+        }
+      ],
+      "reference_pattern": "zzb",
+      "reference_only_outliers": 0,
+      "pattern_only_outliers": 0,
+      "outlier_ci95": [
+        0.00033558044573555695,
+        0.000637391069148018
+      ]
+    },
+    {
+      "scenario": "narrowband",
+      "pattern": "robust",
+      "snr_db": 0.0,
+      "trials": 80000,
+      "outlier_count": 5020,
+      "outlier_rate": 0.06275,
+      "rmse_samples": 1.2656496442940068,
+      "mean_erased": 2.031075,
+      "max_erased": 3,
+      "fraction_over_budget": 0.0,
+      "fewer_than_two_pilots": 0,
+      "by_erasure_count": [
+        {
+          "erased": 1,
+          "trials": 18038,
+          "outlier_count": 724,
+          "outlier_rate": 0.040137487526333296,
+          "rmse_samples": 1.0221481392901368
+        },
+        {
+          "erased": 2,
+          "trials": 41438,
+          "outlier_count": 2419,
+          "outlier_rate": 0.058376369515903276,
+          "rmse_samples": 1.2325497132552292
+        },
+        {
+          "erased": 3,
+          "trials": 20524,
+          "outlier_count": 1877,
+          "outlier_rate": 0.09145390762034691,
+          "rmse_samples": 1.5028058957444965
+        }
+      ],
+      "reference_pattern": "zzb",
+      "reference_only_outliers": 9621,
+      "pattern_only_outliers": 4263,
+      "outlier_ci95": [
+        0.06109040737504907,
+        0.06445158255540227
+      ]
+    },
+    {
+      "scenario": "narrowband",
+      "pattern": "robust",
+      "snr_db": 2.0,
+      "trials": 80000,
+      "outlier_count": 805,
+      "outlier_rate": 0.0100625,
+      "rmse_samples": 0.4660093236418601,
+      "mean_erased": 2.031075,
+      "max_erased": 3,
+      "fraction_over_budget": 0.0,
+      "fewer_than_two_pilots": 0,
+      "by_erasure_count": [
+        {
+          "erased": 1,
+          "trials": 18038,
+          "outlier_count": 69,
+          "outlier_rate": 0.003825257789111875,
+          "rmse_samples": 0.31895253492386183
+        },
+        {
+          "erased": 2,
+          "trials": 41438,
+          "outlier_count": 359,
+          "outlier_rate": 0.008663545537912062,
+          "rmse_samples": 0.4476386080861347
+        },
+        {
+          "erased": 3,
+          "trials": 20524,
+          "outlier_count": 377,
+          "outlier_rate": 0.01836873903722471,
+          "rmse_samples": 0.5937206584012265
+        }
+      ],
+      "reference_pattern": "zzb",
+      "reference_only_outliers": 3080,
+      "pattern_only_outliers": 764,
+      "outlier_ci95": [
+        0.009394033541727692,
+        0.010778016067307208
+      ]
+    },
+    {
+      "scenario": "narrowband",
+      "pattern": "robust",
+      "snr_db": 4.0,
+      "trials": 80000,
+      "outlier_count": 52,
+      "outlier_rate": 0.00065,
+      "rmse_samples": 0.13259117856479302,
+      "mean_erased": 2.031075,
+      "max_erased": 3,
+      "fraction_over_budget": 0.0,
+      "fewer_than_two_pilots": 0,
+      "by_erasure_count": [
+        {
+          "erased": 1,
+          "trials": 18038,
+          "outlier_count": 2,
+          "outlier_rate": 0.00011087703736556159,
+          "rmse_samples": 0.090347616907139
+        },
+        {
+          "erased": 2,
+          "trials": 41438,
+          "outlier_count": 18,
+          "outlier_rate": 0.00043438389883681644,
+          "rmse_samples": 0.12760590908359196
+        },
+        {
+          "erased": 3,
+          "trials": 20524,
+          "outlier_count": 32,
+          "outlier_rate": 0.0015591502631066068,
+          "rmse_samples": 0.1687494203714232
+        }
+      ],
+      "reference_pattern": "zzb",
+      "reference_only_outliers": 555,
+      "pattern_only_outliers": 52,
+      "outlier_ci95": [
+        0.0004957495054835162,
+        0.0008522040034264518
+      ]
+    },
+    {
+      "scenario": "narrowband",
+      "pattern": "robust",
+      "snr_db": 6.0,
+      "trials": 80000,
+      "outlier_count": 1,
+      "outlier_rate": 1.25e-05,
+      "rmse_samples": 0.06042365952494376,
+      "mean_erased": 2.031075,
+      "max_erased": 3,
+      "fraction_over_budget": 0.0,
+      "fewer_than_two_pilots": 0,
+      "by_erasure_count": [
+        {
+          "erased": 1,
+          "trials": 18038,
+          "outlier_count": 0,
+          "outlier_rate": 0.0,
+          "rmse_samples": 0.05547508433626649
+        },
+        {
+          "erased": 2,
+          "trials": 41438,
+          "outlier_count": 1,
+          "outlier_rate": 2.4132438824267582e-05,
+          "rmse_samples": 0.06139099704557896
+        },
+        {
+          "erased": 3,
+          "trials": 20524,
+          "outlier_count": 0,
+          "outlier_rate": 0.0,
+          "rmse_samples": 0.06258730904092338
+        }
+      ],
+      "reference_pattern": "zzb",
+      "reference_only_outliers": 37,
+      "pattern_only_outliers": 1,
+      "outlier_ci95": [
+        2.206560344545902e-06,
+        7.080816887568563e-05
+      ]
+    },
+    {
+      "scenario": "two_ray",
+      "pattern": "uniform",
+      "snr_db": 0.0,
+      "trials": 80000,
+      "outlier_count": 6570,
+      "outlier_rate": 0.082125,
+      "rmse_samples": 2.854107535820574,
+      "mean_erased": 0.0,
+      "max_erased": 0,
+      "fraction_over_budget": 0.0,
+      "fewer_than_two_pilots": 0,
+      "by_erasure_count": [
+        {
+          "erased": 0,
+          "trials": 80000,
+          "outlier_count": 6570,
+          "outlier_rate": 0.082125,
+          "rmse_samples": 2.854107535820574
+        }
+      ],
+      "reference_pattern": "zzb",
+      "reference_only_outliers": 5924,
+      "pattern_only_outliers": 6042,
+      "outlier_ci95": [
+        0.08024246994861803,
+        0.08404765936456063
+      ]
+    },
+    {
+      "scenario": "two_ray",
+      "pattern": "uniform",
+      "snr_db": 2.0,
+      "trials": 80000,
+      "outlier_count": 4662,
+      "outlier_rate": 0.058275,
+      "rmse_samples": 2.646938849477676,
+      "mean_erased": 0.0,
+      "max_erased": 0,
+      "fraction_over_budget": 0.0,
+      "fewer_than_two_pilots": 0,
+      "by_erasure_count": [
+        {
+          "erased": 0,
+          "trials": 80000,
+          "outlier_count": 4662,
+          "outlier_rate": 0.058275,
+          "rmse_samples": 2.646938849477676
+        }
+      ],
+      "reference_pattern": "zzb",
+      "reference_only_outliers": 1366,
+      "pattern_only_outliers": 4592,
+      "outlier_ci95": [
+        0.056672782219065077,
+        0.059919637453956356
+      ]
+    },
+    {
+      "scenario": "two_ray",
+      "pattern": "uniform",
+      "snr_db": 4.0,
+      "trials": 80000,
+      "outlier_count": 3937,
+      "outlier_rate": 0.0492125,
+      "rmse_samples": 2.464164801518435,
+      "mean_erased": 0.0,
+      "max_erased": 0,
+      "fraction_over_budget": 0.0,
+      "fewer_than_two_pilots": 0,
+      "by_erasure_count": [
+        {
+          "erased": 0,
+          "trials": 80000,
+          "outlier_count": 3937,
+          "outlier_rate": 0.0492125,
+          "rmse_samples": 2.464164801518435
+        }
+      ],
+      "reference_pattern": "zzb",
+      "reference_only_outliers": 153,
+      "pattern_only_outliers": 3933,
+      "outlier_ci95": [
+        0.047735090580733094,
+        0.05073319938101267
+      ]
+    },
+    {
+      "scenario": "two_ray",
+      "pattern": "uniform",
+      "snr_db": 6.0,
+      "trials": 80000,
+      "outlier_count": 3323,
+      "outlier_rate": 0.0415375,
+      "rmse_samples": 2.265254603668704,
+      "mean_erased": 0.0,
+      "max_erased": 0,
+      "fraction_over_budget": 0.0,
+      "fewer_than_two_pilots": 0,
+      "by_erasure_count": [
+        {
+          "erased": 0,
+          "trials": 80000,
+          "outlier_count": 3323,
+          "outlier_rate": 0.0415375,
+          "rmse_samples": 2.265254603668704
+        }
+      ],
+      "reference_pattern": "zzb",
+      "reference_only_outliers": 5,
+      "pattern_only_outliers": 3323,
+      "outlier_ci95": [
+        0.0401767259854863,
+        0.0429423010207791
+      ]
+    },
+    {
+      "scenario": "two_ray",
+      "pattern": "nominal",
+      "snr_db": 0.0,
+      "trials": 80000,
+      "outlier_count": 2616,
+      "outlier_rate": 0.0327,
+      "rmse_samples": 0.90995439426318,
+      "mean_erased": 0.0,
+      "max_erased": 0,
+      "fraction_over_budget": 0.0,
+      "fewer_than_two_pilots": 0,
+      "by_erasure_count": [
+        {
+          "erased": 0,
+          "trials": 80000,
+          "outlier_count": 2616,
+          "outlier_rate": 0.0327,
+          "rmse_samples": 0.90995439426318
+        }
+      ],
+      "reference_pattern": "zzb",
+      "reference_only_outliers": 6021,
+      "pattern_only_outliers": 2185,
+      "outlier_ci95": [
+        0.03148984650774869,
+        0.03395502918007272
+      ]
+    },
+    {
+      "scenario": "two_ray",
+      "pattern": "nominal",
+      "snr_db": 2.0,
+      "trials": 80000,
+      "outlier_count": 313,
+      "outlier_rate": 0.0039125,
+      "rmse_samples": 0.2944267674343708,
+      "mean_erased": 0.0,
+      "max_erased": 0,
+      "fraction_over_budget": 0.0,
+      "fewer_than_two_pilots": 0,
+      "by_erasure_count": [
+        {
+          "erased": 0,
+          "trials": 80000,
+          "outlier_count": 313,
+          "outlier_rate": 0.0039125,
+          "rmse_samples": 0.2944267674343708
+        }
+      ],
+      "reference_pattern": "zzb",
+      "reference_only_outliers": 1415,
+      "pattern_only_outliers": 292,
+      "outlier_ci95": [
+        0.0035030826265322976,
+        0.004369557578436909
+      ]
+    },
+    {
+      "scenario": "two_ray",
+      "pattern": "nominal",
+      "snr_db": 4.0,
+      "trials": 80000,
+      "outlier_count": 9,
+      "outlier_rate": 0.0001125,
+      "rmse_samples": 0.08248294389629521,
+      "mean_erased": 0.0,
+      "max_erased": 0,
+      "fraction_over_budget": 0.0,
+      "fewer_than_two_pilots": 0,
+      "by_erasure_count": [
+        {
+          "erased": 0,
+          "trials": 80000,
+          "outlier_count": 9,
+          "outlier_rate": 0.0001125,
+          "rmse_samples": 0.08248294389629521
+        }
+      ],
+      "reference_pattern": "zzb",
+      "reference_only_outliers": 157,
+      "pattern_only_outliers": 9,
+      "outlier_ci95": [
+        5.9189514882564703e-05,
+        0.0002138156111517431
+      ]
+    },
+    {
+      "scenario": "two_ray",
+      "pattern": "nominal",
+      "snr_db": 6.0,
+      "trials": 80000,
+      "outlier_count": 0,
+      "outlier_rate": 0.0,
+      "rmse_samples": 0.05727758332555534,
+      "mean_erased": 0.0,
+      "max_erased": 0,
+      "fraction_over_budget": 0.0,
+      "fewer_than_two_pilots": 0,
+      "by_erasure_count": [
+        {
+          "erased": 0,
+          "trials": 80000,
+          "outlier_count": 0,
+          "outlier_rate": 0.0,
+          "rmse_samples": 0.05727758332555534
+        }
+      ],
+      "reference_pattern": "zzb",
+      "reference_only_outliers": 5,
+      "pattern_only_outliers": 0,
+      "outlier_ci95": [
+        0.0,
+        4.8015929618471984e-05
+      ]
+    },
+    {
+      "scenario": "two_ray",
+      "pattern": "zzb",
+      "snr_db": 0.0,
+      "trials": 80000,
+      "outlier_count": 6452,
+      "outlier_rate": 0.08065,
+      "rmse_samples": 1.137470533360364,
+      "mean_erased": 0.0,
+      "max_erased": 0,
+      "fraction_over_budget": 0.0,
+      "fewer_than_two_pilots": 0,
+      "by_erasure_count": [
+        {
+          "erased": 0,
+          "trials": 80000,
+          "outlier_count": 6452,
+          "outlier_rate": 0.08065,
+          "rmse_samples": 1.137470533360364
+        }
+      ],
+      "reference_pattern": "zzb",
+      "reference_only_outliers": 0,
+      "pattern_only_outliers": 0,
+      "outlier_ci95": [
+        0.07878318707901057,
+        0.08255708388116044
+      ]
+    },
+    {
+      "scenario": "two_ray",
+      "pattern": "zzb",
+      "snr_db": 2.0,
+      "trials": 80000,
+      "outlier_count": 1436,
+      "outlier_rate": 0.01795,
+      "rmse_samples": 0.4525638099990531,
+      "mean_erased": 0.0,
+      "max_erased": 0,
+      "fraction_over_budget": 0.0,
+      "fewer_than_two_pilots": 0,
+      "by_erasure_count": [
+        {
+          "erased": 0,
+          "trials": 80000,
+          "outlier_count": 1436,
+          "outlier_rate": 0.01795,
+          "rmse_samples": 0.4525638099990531
+        }
+      ],
+      "reference_pattern": "zzb",
+      "reference_only_outliers": 0,
+      "pattern_only_outliers": 0,
+      "outlier_ci95": [
+        0.017052846766118384,
+        0.018893445391626785
+      ]
+    },
+    {
+      "scenario": "two_ray",
+      "pattern": "zzb",
+      "snr_db": 4.0,
+      "trials": 80000,
+      "outlier_count": 157,
+      "outlier_rate": 0.0019625,
+      "rmse_samples": 0.1314892820731296,
+      "mean_erased": 0.0,
+      "max_erased": 0,
+      "fraction_over_budget": 0.0,
+      "fewer_than_two_pilots": 0,
+      "by_erasure_count": [
+        {
+          "erased": 0,
+          "trials": 80000,
+          "outlier_count": 157,
+          "outlier_rate": 0.0019625,
+          "rmse_samples": 0.1314892820731296
+        }
+      ],
+      "reference_pattern": "zzb",
+      "reference_only_outliers": 0,
+      "pattern_only_outliers": 0,
+      "outlier_ci95": [
+        0.0016788130188586689,
+        0.00229401444823605
+      ]
+    },
+    {
+      "scenario": "two_ray",
+      "pattern": "zzb",
+      "snr_db": 6.0,
+      "trials": 80000,
+      "outlier_count": 5,
+      "outlier_rate": 6.25e-05,
+      "rmse_samples": 0.05596859164794717,
+      "mean_erased": 0.0,
+      "max_erased": 0,
+      "fraction_over_budget": 0.0,
+      "fewer_than_two_pilots": 0,
+      "by_erasure_count": [
+        {
+          "erased": 0,
+          "trials": 80000,
+          "outlier_count": 5,
+          "outlier_rate": 6.25e-05,
+          "rmse_samples": 0.05596859164794717
+        }
+      ],
+      "reference_pattern": "zzb",
+      "reference_only_outliers": 0,
+      "pattern_only_outliers": 0,
+      "outlier_ci95": [
+        2.6696550303298823e-05,
+        0.00014631337732397086
+      ]
+    },
+    {
+      "scenario": "two_ray",
+      "pattern": "robust",
+      "snr_db": 0.0,
+      "trials": 80000,
+      "outlier_count": 2542,
+      "outlier_rate": 0.031775,
+      "rmse_samples": 0.8928345133479436,
+      "mean_erased": 0.0,
+      "max_erased": 0,
+      "fraction_over_budget": 0.0,
+      "fewer_than_two_pilots": 0,
+      "by_erasure_count": [
+        {
+          "erased": 0,
+          "trials": 80000,
+          "outlier_count": 2542,
+          "outlier_rate": 0.031775,
+          "rmse_samples": 0.8928345133479436
+        }
+      ],
+      "reference_pattern": "zzb",
+      "reference_only_outliers": 6184,
+      "pattern_only_outliers": 2274,
+      "outlier_ci95": [
+        0.030581862127917463,
+        0.03301310238937375
+      ]
+    },
+    {
+      "scenario": "two_ray",
+      "pattern": "robust",
+      "snr_db": 2.0,
+      "trials": 80000,
+      "outlier_count": 281,
+      "outlier_rate": 0.0035125,
+      "rmse_samples": 0.2865665370687421,
+      "mean_erased": 0.0,
+      "max_erased": 0,
+      "fraction_over_budget": 0.0,
+      "fewer_than_two_pilots": 0,
+      "by_erasure_count": [
+        {
+          "erased": 0,
+          "trials": 80000,
+          "outlier_count": 281,
+          "outlier_rate": 0.0035125,
+          "rmse_samples": 0.2865665370687421
+        }
+      ],
+      "reference_pattern": "zzb",
+      "reference_only_outliers": 1427,
+      "pattern_only_outliers": 272,
+      "outlier_ci95": [
+        0.003125691209630996,
+        0.003946987408081906
+      ]
+    },
+    {
+      "scenario": "two_ray",
+      "pattern": "robust",
+      "snr_db": 4.0,
+      "trials": 80000,
+      "outlier_count": 8,
+      "outlier_rate": 0.0001,
+      "rmse_samples": 0.08536463133993648,
+      "mean_erased": 0.0,
+      "max_erased": 0,
+      "fraction_over_budget": 0.0,
+      "fewer_than_two_pilots": 0,
+      "by_erasure_count": [
+        {
+          "erased": 0,
+          "trials": 80000,
+          "outlier_count": 8,
+          "outlier_rate": 0.0001,
+          "rmse_samples": 0.08536463133993648
+        }
+      ],
+      "reference_pattern": "zzb",
+      "reference_only_outliers": 157,
+      "pattern_only_outliers": 8,
+      "outlier_ci95": [
+        5.067332858576303e-05,
+        0.00019733299784678528
+      ]
+    },
+    {
+      "scenario": "two_ray",
+      "pattern": "robust",
+      "snr_db": 6.0,
+      "trials": 80000,
+      "outlier_count": 0,
+      "outlier_rate": 0.0,
+      "rmse_samples": 0.05843345848337488,
+      "mean_erased": 0.0,
+      "max_erased": 0,
+      "fraction_over_budget": 0.0,
+      "fewer_than_two_pilots": 0,
+      "by_erasure_count": [
+        {
+          "erased": 0,
+          "trials": 80000,
+          "outlier_count": 0,
+          "outlier_rate": 0.0,
+          "rmse_samples": 0.05843345848337488
+        }
+      ],
+      "reference_pattern": "zzb",
+      "reference_only_outliers": 5,
+      "pattern_only_outliers": 0,
+      "outlier_ci95": [
+        0.0,
+        4.8015929618471984e-05
+      ]
+    },
+    {
+      "scenario": "narrowband_two_ray",
+      "pattern": "uniform",
+      "snr_db": 0.0,
+      "trials": 80000,
+      "outlier_count": 9527,
+      "outlier_rate": 0.1190875,
+      "rmse_samples": 3.014299955327354,
+      "mean_erased": 2.0882875,
+      "max_erased": 3,
+      "fraction_over_budget": 0.0,
+      "fewer_than_two_pilots": 0,
+      "by_erasure_count": [
+        {
+          "erased": 2,
+          "trials": 72937,
+          "outlier_count": 8538,
+          "outlier_rate": 0.11705992843138599,
+          "rmse_samples": 3.010276399142429
+        },
+        {
+          "erased": 3,
+          "trials": 7063,
+          "outlier_count": 989,
+          "outlier_rate": 0.1400254849214215,
+          "rmse_samples": 3.0555398968092815
+        }
+      ],
+      "reference_pattern": "zzb",
+      "reference_only_outliers": 10664,
+      "pattern_only_outliers": 8079,
+      "outlier_ci95": [
+        0.11686135727601618,
+        0.12135022245956542
+      ]
+    },
+    {
+      "scenario": "narrowband_two_ray",
+      "pattern": "uniform",
+      "snr_db": 2.0,
+      "trials": 80000,
+      "outlier_count": 5544,
+      "outlier_rate": 0.0693,
+      "rmse_samples": 2.75053529478682,
+      "mean_erased": 2.0882875,
+      "max_erased": 3,
+      "fraction_over_budget": 0.0,
+      "fewer_than_two_pilots": 0,
+      "by_erasure_count": [
+        {
+          "erased": 2,
+          "trials": 72937,
+          "outlier_count": 5008,
+          "outlier_rate": 0.06866199596912403,
+          "rmse_samples": 2.749118857542003
+        },
+        {
+          "erased": 3,
+          "trials": 7063,
+          "outlier_count": 536,
+          "outlier_rate": 0.07588843267733258,
+          "rmse_samples": 2.7651198872965557
+        }
+      ],
+      "reference_pattern": "zzb",
+      "reference_only_outliers": 4046,
+      "pattern_only_outliers": 5256,
+      "outlier_ci95": [
+        0.06756075558118609,
+        0.07108060534058729
+      ]
+    },
+    {
+      "scenario": "narrowband_two_ray",
+      "pattern": "uniform",
+      "snr_db": 4.0,
+      "trials": 80000,
+      "outlier_count": 4321,
+      "outlier_rate": 0.0540125,
+      "rmse_samples": 2.564158554888063,
+      "mean_erased": 2.0882875,
+      "max_erased": 3,
+      "fraction_over_budget": 0.0,
+      "fewer_than_two_pilots": 0,
+      "by_erasure_count": [
+        {
+          "erased": 2,
+          "trials": 72937,
+          "outlier_count": 3943,
+          "outlier_rate": 0.05406035345572206,
+          "rmse_samples": 2.5670391119996583
+        },
+        {
+          "erased": 3,
+          "trials": 7063,
+          "outlier_count": 378,
+          "outlier_rate": 0.053518334985133795,
+          "rmse_samples": 2.53422062317189
+        }
+      ],
+      "reference_pattern": "zzb",
+      "reference_only_outliers": 1042,
+      "pattern_only_outliers": 4277,
+      "outlier_ci95": [
+        0.052467440853262395,
+        0.055600388155559025
+      ]
+    },
+    {
+      "scenario": "narrowband_two_ray",
+      "pattern": "uniform",
+      "snr_db": 6.0,
+      "trials": 80000,
+      "outlier_count": 3686,
+      "outlier_rate": 0.046075,
+      "rmse_samples": 2.3844994002520625,
+      "mean_erased": 2.0882875,
+      "max_erased": 3,
+      "fraction_over_budget": 0.0,
+      "fewer_than_two_pilots": 0,
+      "by_erasure_count": [
+        {
+          "erased": 2,
+          "trials": 72937,
+          "outlier_count": 3353,
+          "outlier_rate": 0.04597118060792191,
+          "rmse_samples": 2.382164438746091
+        },
+        {
+          "erased": 3,
+          "trials": 7063,
+          "outlier_count": 333,
+          "outlier_rate": 0.047147104629760725,
+          "rmse_samples": 2.4084793042933597
+        }
+      ],
+      "reference_pattern": "zzb",
+      "reference_only_outliers": 175,
+      "pattern_only_outliers": 3677,
+      "outlier_ci95": [
+        0.04464391032236461,
+        0.04754968093933951
+      ]
+    },
+    {
+      "scenario": "narrowband_two_ray",
+      "pattern": "nominal",
+      "snr_db": 0.0,
+      "trials": 80000,
+      "outlier_count": 6284,
+      "outlier_rate": 0.07855,
+      "rmse_samples": 1.338604660892422,
+      "mean_erased": 2.0261875,
+      "max_erased": 4,
+      "fraction_over_budget": 0.0093875,
+      "fewer_than_two_pilots": 0,
+      "by_erasure_count": [
+        {
+          "erased": 1,
+          "trials": 21427,
+          "outlier_count": 1080,
+          "outlier_rate": 0.05040369627105988,
+          "rmse_samples": 1.0872389537137086
+        },
+        {
+          "erased": 2,
+          "trials": 35802,
+          "outlier_count": 2746,
+          "outlier_rate": 0.07669962571923357,
+          "rmse_samples": 1.289569182990271
+        },
+        {
+          "erased": 3,
+          "trials": 22020,
+          "outlier_count": 2323,
+          "outlier_rate": 0.10549500454132607,
+          "rmse_samples": 1.6011114986208332
+        },
+        {
+          "erased": 4,
+          "trials": 751,
+          "outlier_count": 135,
+          "outlier_rate": 0.17976031957390146,
+          "rmse_samples": 1.6451176083163739
+        }
+      ],
+      "reference_pattern": "zzb",
+      "reference_only_outliers": 10613,
+      "pattern_only_outliers": 4785,
+      "outlier_ci95": [
+        0.07670588721196422,
+        0.08043458541511117
+      ]
+    },
+    {
+      "scenario": "narrowband_two_ray",
+      "pattern": "nominal",
+      "snr_db": 2.0,
+      "trials": 80000,
+      "outlier_count": 1382,
+      "outlier_rate": 0.017275,
+      "rmse_samples": 0.5822806432683654,
+      "mean_erased": 2.0261875,
+      "max_erased": 4,
+      "fraction_over_budget": 0.0093875,
+      "fewer_than_two_pilots": 0,
+      "by_erasure_count": [
+        {
+          "erased": 1,
+          "trials": 21427,
+          "outlier_count": 162,
+          "outlier_rate": 0.007560554440658981,
+          "rmse_samples": 0.41346718288487183
+        },
+        {
+          "erased": 2,
+          "trials": 35802,
+          "outlier_count": 576,
+          "outlier_rate": 0.01608848667672197,
+          "rmse_samples": 0.5299403516457819
+        },
+        {
+          "erased": 3,
+          "trials": 22020,
+          "outlier_count": 590,
+          "outlier_rate": 0.026793823796548592,
+          "rmse_samples": 0.7621063920940024
+        },
+        {
+          "erased": 4,
+          "trials": 751,
+          "outlier_count": 54,
+          "outlier_rate": 0.07190412782956059,
+          "rmse_samples": 0.9065047375938683
+        }
+      ],
+      "reference_pattern": "zzb",
+      "reference_only_outliers": 4154,
+      "pattern_only_outliers": 1202,
+      "outlier_ci95": [
+        0.016395026651485966,
+        0.01820133032776419
+      ]
+    },
+    {
+      "scenario": "narrowband_two_ray",
+      "pattern": "nominal",
+      "snr_db": 4.0,
+      "trials": 80000,
+      "outlier_count": 136,
+      "outlier_rate": 0.0017,
+      "rmse_samples": 0.19678232225133657,
+      "mean_erased": 2.0261875,
+      "max_erased": 4,
+      "fraction_over_budget": 0.0093875,
+      "fewer_than_two_pilots": 0,
+      "by_erasure_count": [
+        {
+          "erased": 1,
+          "trials": 21427,
+          "outlier_count": 6,
+          "outlier_rate": 0.00028002053483922154,
+          "rmse_samples": 0.11981240441684861
+        },
+        {
+          "erased": 2,
+          "trials": 35802,
+          "outlier_count": 49,
+          "outlier_rate": 0.0013686386235405843,
+          "rmse_samples": 0.17439417750566452
+        },
+        {
+          "erased": 3,
+          "trials": 22020,
+          "outlier_count": 65,
+          "outlier_rate": 0.0029518619436875566,
+          "rmse_samples": 0.2679276484260363
+        },
+        {
+          "erased": 4,
+          "trials": 751,
+          "outlier_count": 16,
+          "outlier_rate": 0.02130492676431425,
+          "rmse_samples": 0.4009128738910206
+        }
+      ],
+      "reference_pattern": "zzb",
+      "reference_only_outliers": 1075,
+      "pattern_only_outliers": 125,
+      "outlier_ci95": [
+        0.0014374638027405868,
+        0.002010388872717182
+      ]
+    },
+    {
+      "scenario": "narrowband_two_ray",
+      "pattern": "nominal",
+      "snr_db": 6.0,
+      "trials": 80000,
+      "outlier_count": 9,
+      "outlier_rate": 0.0001125,
+      "rmse_samples": 0.07608623944919488,
+      "mean_erased": 2.0261875,
+      "max_erased": 4,
+      "fraction_over_budget": 0.0093875,
+      "fewer_than_two_pilots": 0,
+      "by_erasure_count": [
+        {
+          "erased": 1,
+          "trials": 21427,
+          "outlier_count": 0,
+          "outlier_rate": 0.0,
+          "rmse_samples": 0.06126609056577273
+        },
+        {
+          "erased": 2,
+          "trials": 35802,
+          "outlier_count": 3,
+          "outlier_rate": 8.379420144126027e-05,
+          "rmse_samples": 0.07178732445885178
+        },
+        {
+          "erased": 3,
+          "trials": 22020,
+          "outlier_count": 3,
+          "outlier_rate": 0.00013623978201634878,
+          "rmse_samples": 0.09275491639344506
+        },
+        {
+          "erased": 4,
+          "trials": 751,
+          "outlier_count": 3,
+          "outlier_rate": 0.0039946737683089215,
+          "rmse_samples": 0.10794686534569731
+        }
+      ],
+      "reference_pattern": "zzb",
+      "reference_only_outliers": 183,
+      "pattern_only_outliers": 8,
+      "outlier_ci95": [
+        5.9189514882564703e-05,
+        0.0002138156111517431
+      ]
+    },
+    {
+      "scenario": "narrowband_two_ray",
+      "pattern": "zzb",
+      "snr_db": 0.0,
+      "trials": 80000,
+      "outlier_count": 12112,
+      "outlier_rate": 0.1514,
+      "rmse_samples": 1.551790386346696,
+      "mean_erased": 1.49005,
+      "max_erased": 5,
+      "fraction_over_budget": 0.0815125,
+      "fewer_than_two_pilots": 0,
+      "by_erasure_count": [
+        {
+          "erased": 0,
+          "trials": 4989,
+          "outlier_count": 413,
+          "outlier_rate": 0.08278212066546402,
+          "rmse_samples": 1.1878998394338072
+        },
+        {
+          "erased": 1,
+          "trials": 50373,
+          "outlier_count": 7336,
+          "outlier_rate": 0.1456335735413813,
+          "rmse_samples": 1.324491792788468
+        },
+        {
+          "erased": 2,
+          "trials": 13788,
+          "outlier_count": 2234,
+          "outlier_rate": 0.16202494923121555,
+          "rmse_samples": 1.771305157418366
+        },
+        {
+          "erased": 3,
+          "trials": 4329,
+          "outlier_count": 785,
+          "outlier_rate": 0.18133518133518134,
+          "rmse_samples": 2.206173970133048
+        },
+        {
+          "erased": 4,
+          "trials": 4337,
+          "outlier_count": 822,
+          "outlier_rate": 0.1895319345169472,
+          "rmse_samples": 2.1222176107579993
+        },
+        {
+          "erased": 5,
+          "trials": 2184,
+          "outlier_count": 522,
+          "outlier_rate": 0.23901098901098902,
+          "rmse_samples": 2.4744761449885537
+        }
+      ],
+      "reference_pattern": "zzb",
+      "reference_only_outliers": 0,
+      "pattern_only_outliers": 0,
+      "outlier_ci95": [
+        0.14893293628795948,
+        0.15390054041817056
+      ]
+    },
+    {
+      "scenario": "narrowband_two_ray",
+      "pattern": "zzb",
+      "snr_db": 2.0,
+      "trials": 80000,
+      "outlier_count": 4334,
+      "outlier_rate": 0.054175,
+      "rmse_samples": 0.8350897470168636,
+      "mean_erased": 1.49005,
+      "max_erased": 5,
+      "fraction_over_budget": 0.0815125,
+      "fewer_than_two_pilots": 0,
+      "by_erasure_count": [
+        {
+          "erased": 0,
+          "trials": 4989,
+          "outlier_count": 91,
+          "outlier_rate": 0.018240128282220887,
+          "rmse_samples": 0.4832776132849144
+        },
+        {
+          "erased": 1,
+          "trials": 50373,
+          "outlier_count": 2625,
+          "outlier_rate": 0.05211125007444464,
+          "rmse_samples": 0.6195997531579218
+        },
+        {
+          "erased": 2,
+          "trials": 13788,
+          "outlier_count": 757,
+          "outlier_rate": 0.05490281404119524,
+          "rmse_samples": 0.9679695789213641
+        },
+        {
+          "erased": 3,
+          "trials": 4329,
+          "outlier_count": 276,
+          "outlier_rate": 0.06375606375606375,
+          "rmse_samples": 1.364809839066905
+        },
+        {
+          "erased": 4,
+          "trials": 4337,
+          "outlier_count": 326,
+          "outlier_rate": 0.07516716624394743,
+          "rmse_samples": 1.334681362907635
+        },
+        {
+          "erased": 5,
+          "trials": 2184,
+          "outlier_count": 259,
+          "outlier_rate": 0.11858974358974358,
+          "rmse_samples": 1.7354887172001972
+        }
+      ],
+      "reference_pattern": "zzb",
+      "reference_only_outliers": 0,
+      "pattern_only_outliers": 0,
+      "outlier_ci95": [
+        0.052627713675242854,
+        0.05576509972840145
+      ]
+    },
+    {
+      "scenario": "narrowband_two_ray",
+      "pattern": "zzb",
+      "snr_db": 4.0,
+      "trials": 80000,
+      "outlier_count": 1086,
+      "outlier_rate": 0.013575,
+      "rmse_samples": 0.3775287191236337,
+      "mean_erased": 1.49005,
+      "max_erased": 5,
+      "fraction_over_budget": 0.0815125,
+      "fewer_than_two_pilots": 0,
+      "by_erasure_count": [
+        {
+          "erased": 0,
+          "trials": 4989,
+          "outlier_count": 12,
+          "outlier_rate": 0.0024052916416115455,
+          "rmse_samples": 0.09878547304035692
+        },
+        {
+          "erased": 1,
+          "trials": 50373,
+          "outlier_count": 669,
+          "outlier_rate": 0.013280924304687036,
+          "rmse_samples": 0.23548308914354368
+        },
+        {
+          "erased": 2,
+          "trials": 13788,
+          "outlier_count": 179,
+          "outlier_rate": 0.012982303452277343,
+          "rmse_samples": 0.40358318459346576
+        },
+        {
+          "erased": 3,
+          "trials": 4329,
+          "outlier_count": 63,
+          "outlier_rate": 0.014553014553014554,
+          "rmse_samples": 0.6970743879855249
+        },
+        {
+          "erased": 4,
+          "trials": 4337,
+          "outlier_count": 72,
+          "outlier_rate": 0.01660133732995158,
+          "rmse_samples": 0.6025900773163967
+        },
+        {
+          "erased": 5,
+          "trials": 2184,
+          "outlier_count": 91,
+          "outlier_rate": 0.041666666666666664,
+          "rmse_samples": 1.0986432822675947
+        }
+      ],
+      "reference_pattern": "zzb",
+      "reference_only_outliers": 0,
+      "pattern_only_outliers": 0,
+      "outlier_ci95": [
+        0.012796163310946128,
+        0.014400548986183205
+      ]
+    },
+    {
+      "scenario": "narrowband_two_ray",
+      "pattern": "zzb",
+      "snr_db": 6.0,
+      "trials": 80000,
+      "outlier_count": 184,
+      "outlier_rate": 0.0023,
+      "rmse_samples": 0.1437786540185872,
+      "mean_erased": 1.49005,
+      "max_erased": 5,
+      "fraction_over_budget": 0.0815125,
+      "fewer_than_two_pilots": 0,
+      "by_erasure_count": [
+        {
+          "erased": 0,
+          "trials": 4989,
+          "outlier_count": 0,
+          "outlier_rate": 0.0,
+          "rmse_samples": 0.05448788354718665
+        },
+        {
+          "erased": 1,
+          "trials": 50373,
+          "outlier_count": 121,
+          "outlier_rate": 0.0024020804796220196,
+          "rmse_samples": 0.08529700980075389
+        },
+        {
+          "erased": 2,
+          "trials": 13788,
+          "outlier_count": 22,
+          "outlier_rate": 0.0015955903684363214,
+          "rmse_samples": 0.12219048019704638
+        },
+        {
+          "erased": 3,
+          "trials": 4329,
+          "outlier_count": 10,
+          "outlier_rate": 0.00231000231000231,
+          "rmse_samples": 0.3134921693693554
+        },
+        {
+          "erased": 4,
+          "trials": 4337,
+          "outlier_count": 12,
+          "outlier_rate": 0.00276688955499193,
+          "rmse_samples": 0.21573850987234808
+        },
+        {
+          "erased": 5,
+          "trials": 2184,
+          "outlier_count": 19,
+          "outlier_rate": 0.0086996336996337,
+          "rmse_samples": 0.44850043361144065
+        }
+      ],
+      "reference_pattern": "zzb",
+      "reference_only_outliers": 0,
+      "pattern_only_outliers": 0,
+      "outlier_ci95": [
+        0.0019911007047074677,
+        0.002656694351634759
+      ]
+    },
+    {
+      "scenario": "narrowband_two_ray",
+      "pattern": "robust",
+      "snr_db": 0.0,
+      "trials": 80000,
+      "outlier_count": 6140,
+      "outlier_rate": 0.07675,
+      "rmse_samples": 1.330127412853532,
+      "mean_erased": 2.031075,
+      "max_erased": 3,
+      "fraction_over_budget": 0.0,
+      "fewer_than_two_pilots": 0,
+      "by_erasure_count": [
+        {
+          "erased": 1,
+          "trials": 18038,
+          "outlier_count": 904,
+          "outlier_rate": 0.05011642088923384,
+          "rmse_samples": 1.09771868745875
+        },
+        {
+          "erased": 2,
+          "trials": 41438,
+          "outlier_count": 3008,
+          "outlier_rate": 0.07259037598339688,
+          "rmse_samples": 1.3003124398404442
+        },
+        {
+          "erased": 3,
+          "trials": 20524,
+          "outlier_count": 2228,
+          "outlier_rate": 0.10855583706879751,
+          "rmse_samples": 1.556755881046218
+        }
+      ],
+      "reference_pattern": "zzb",
+      "reference_only_outliers": 11020,
+      "pattern_only_outliers": 5048,
+      "outlier_ci95": [
+        0.07492565616592806,
+        0.07861498931849398
+      ]
+    },
+    {
+      "scenario": "narrowband_two_ray",
+      "pattern": "robust",
+      "snr_db": 2.0,
+      "trials": 80000,
+      "outlier_count": 1345,
+      "outlier_rate": 0.0168125,
+      "rmse_samples": 0.5741891888122493,
+      "mean_erased": 2.031075,
+      "max_erased": 3,
+      "fraction_over_budget": 0.0,
+      "fewer_than_two_pilots": 0,
+      "by_erasure_count": [
+        {
+          "erased": 1,
+          "trials": 18038,
+          "outlier_count": 128,
+          "outlier_rate": 0.007096130391395942,
+          "rmse_samples": 0.396316558178252
+        },
+        {
+          "erased": 2,
+          "trials": 41438,
+          "outlier_count": 607,
+          "outlier_rate": 0.014648390366330422,
+          "rmse_samples": 0.5523973423184593
+        },
+        {
+          "erased": 3,
+          "trials": 20524,
+          "outlier_count": 610,
+          "outlier_rate": 0.029721301890469693,
+          "rmse_samples": 0.7286819032178775
+        }
+      ],
+      "reference_pattern": "zzb",
+      "reference_only_outliers": 4237,
+      "pattern_only_outliers": 1248,
+      "outlier_ci95": [
+        0.015944502683707572,
+        0.017726898710277484
+      ]
+    },
+    {
+      "scenario": "narrowband_two_ray",
+      "pattern": "robust",
+      "snr_db": 4.0,
+      "trials": 80000,
+      "outlier_count": 158,
+      "outlier_rate": 0.001975,
+      "rmse_samples": 0.19165806893485293,
+      "mean_erased": 2.031075,
+      "max_erased": 3,
+      "fraction_over_budget": 0.0,
+      "fewer_than_two_pilots": 0,
+      "by_erasure_count": [
+        {
+          "erased": 1,
+          "trials": 18038,
+          "outlier_count": 7,
+          "outlier_rate": 0.00038806963077946555,
+          "rmse_samples": 0.1039392149736264
+        },
+        {
+          "erased": 2,
+          "trials": 41438,
+          "outlier_count": 61,
+          "outlier_rate": 0.0014720787682803223,
+          "rmse_samples": 0.17059594477701853
+        },
+        {
+          "erased": 3,
+          "trials": 20524,
+          "outlier_count": 90,
+          "outlier_rate": 0.0043851101149873315,
+          "rmse_samples": 0.2737264837835451
+        }
+      ],
+      "reference_pattern": "zzb",
+      "reference_only_outliers": 1085,
+      "pattern_only_outliers": 157,
+      "outlier_ci95": [
+        0.0016903422228470313,
+        0.002307484043849448
+      ]
+    },
+    {
+      "scenario": "narrowband_two_ray",
+      "pattern": "robust",
+      "snr_db": 6.0,
+      "trials": 80000,
+      "outlier_count": 10,
+      "outlier_rate": 0.000125,
+      "rmse_samples": 0.07187517994395314,
+      "mean_erased": 2.031075,
+      "max_erased": 3,
+      "fraction_over_budget": 0.0,
+      "fewer_than_two_pilots": 0,
+      "by_erasure_count": [
+        {
+          "erased": 1,
+          "trials": 18038,
+          "outlier_count": 0,
+          "outlier_rate": 0.0,
+          "rmse_samples": 0.061447637776332054
+        },
+        {
+          "erased": 2,
+          "trials": 41438,
+          "outlier_count": 4,
+          "outlier_rate": 9.652975529707033e-05,
+          "rmse_samples": 0.0746494246074151
+        },
+        {
+          "erased": 3,
+          "trials": 20524,
+          "outlier_count": 6,
+          "outlier_rate": 0.0002923406743324888,
+          "rmse_samples": 0.0746134218649386
+        }
+      ],
+      "reference_pattern": "zzb",
+      "reference_only_outliers": 183,
+      "pattern_only_outliers": 9,
+      "outlier_ci95": [
+        6.790119110452298e-05,
+        0.0002301027345315444
+      ]
+    }
+  ]
+}

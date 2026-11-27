@@ -1,0 +1,1014 @@
+{
+  "4": {
+    "settings": {
+      "n_tones": 128,
+      "pilot_count": 12,
+      "delay_window_samples": 12,
+      "outlier_samples": 1,
+      "fit_snr_db": 4.0,
+      "snr_db": [
+        0.0,
+        2.0,
+        4.0,
+        6.0
+      ],
+      "min_spread_ratio": 0.95,
+      "restarts": 7,
+      "proposals_per_restart": 2200,
+      "design_grid": 321,
+      "zzb_grid": 129,
+      "certificate_grid": 16385,
+      "screen_trials": 8192,
+      "screen_grid": 129,
+      "confirm_trials": 80000,
+      "estimator_grid": 385,
+      "channel_trials": 80000,
+      "interference_to_pilot_db": 12.0,
+      "interferer_bandwidth_bins": 16.0,
+      "erasure_width_bins": 24.0,
+      "echo_power_db": -12.0,
+      "echo_delay_samples": [
+        1.5,
+        3.0
+      ]
+    },
+    "erasures": 4,
+    "spread_floor": 5255.4,
+    "lookup_size": 32768,
+    "audit_grid": 513,
+    "audit_comparison_grid": 1025,
+    "uniform_trials_per_mask": 512,
+    "methods": {
+      "uniform": {
+        "search_evaluations": null,
+        "pilots": [
+          0,
+          12,
+          23,
+          35,
+          46,
+          58,
+          69,
+          81,
+          92,
+          104,
+          115,
+          127
+        ],
+        "spread_worst": 5532.0,
+        "ambiguity_erased": {
+          "lower": 0.9958999334229471,
+          "upper": 0.9959004831244567,
+          "peak_delay": 0.08653783798217773,
+          "peak_survivors": [
+            0,
+            23,
+            46,
+            58,
+            69,
+            81,
+            104,
+            127
+          ]
+        },
+        "max_binary_pep_bounds": [
+          0.3884409190641269,
+          0.3884481991184162
+        ],
+        "mean_mask_zzb_samples_squared": 0.10425928286485756,
+        "max_mask_zzb_samples_squared": 0.1520254124658585,
+        "lookup_max_absolute_error_samples_squared": 3.9774611382270564e-10,
+        "gauss_audit_max_discrepancy_samples_squared": 1.1010431455460434e-10,
+        "screening": {
+          "masks": 495,
+          "mean_outlier_rate": 0.05688723169191919,
+          "max_outlier_rate": 0.06689453125,
+          "selected_survivors": [
+            0,
+            12,
+            23,
+            35,
+            92,
+            104,
+            115,
+            127
+          ]
+        },
+        "screened_mask_confirmation": {
+          "events": 5527,
+          "trials": 80000,
+          "outlier_rate": 0.0690875,
+          "outlier_ci95": [
+            0.06735076509252806,
+            0.07086561623601538
+          ],
+          "rmse_samples": 2.6638541965143694
+        },
+        "uniform_mask_confirmation": {
+          "trials": 253440,
+          "events": 14827,
+          "outlier_rate": 0.05850299873737374,
+          "outlier_stratified_ci95": [
+            0.057589392518249606,
+            0.05941660495649787
+          ],
+          "rmse_samples": 2.6488321710162266
+        }
+      },
+      "nominal": {
+        "search_evaluations": 6210,
+        "pilots": [
+          0,
+          10,
+          19,
+          37,
+          49,
+          56,
+          74,
+          81,
+          100,
+          109,
+          119,
+          127
+        ],
+        "spread_worst": 5841.875,
+        "ambiguity_erased": {
+          "lower": 0.7983469265878315,
+          "upper": 0.7983476123142925,
+          "peak_delay": 0.0551295280456543,
+          "peak_survivors": [
+            0,
+            19,
+            37,
+            49,
+            56,
+            74,
+            109,
+            127
+          ]
+        },
+        "max_binary_pep_bounds": [
+          0.023697802861890493,
+          0.023697990164858056
+        ],
+        "mean_mask_zzb_samples_squared": 0.011725811801328576,
+        "max_mask_zzb_samples_squared": 0.03546817882208317,
+        "lookup_max_absolute_error_samples_squared": 3.270250112374917e-10,
+        "gauss_audit_max_discrepancy_samples_squared": 5.405398351143731e-15,
+        "screening": {
+          "masks": 495,
+          "mean_outlier_rate": 0.004695144807449495,
+          "max_outlier_rate": 0.026123046875,
+          "selected_survivors": [
+            0,
+            10,
+            19,
+            37,
+            100,
+            109,
+            119,
+            127
+          ]
+        },
+        "screened_mask_confirmation": {
+          "events": 2057,
+          "trials": 80000,
+          "outlier_rate": 0.0257125,
+          "outlier_ci95": [
+            0.02463828506132882,
+            0.02683226164910902
+          ],
+          "rmse_samples": 0.29462113187072575
+        },
+        "uniform_mask_confirmation": {
+          "trials": 253440,
+          "events": 1068,
+          "outlier_rate": 0.004214015151515152,
+          "outlier_stratified_ci95": [
+            0.003961910085316885,
+            0.004466120217713418
+          ],
+          "rmse_samples": 0.3502945601403489
+        }
+      },
+      "zzb": {
+        "search_evaluations": 11440,
+        "pilots": [
+          0,
+          1,
+          8,
+          14,
+          31,
+          42,
+          73,
+          105,
+          118,
+          125,
+          126,
+          127
+        ],
+        "spread_worst": 9955.5,
+        "ambiguity_erased": {
+          "lower": 0.9690019900285446,
+          "upper": 0.9690025549888789,
+          "peak_delay": 0.00839996337890625,
+          "peak_survivors": [
+            0,
+            1,
+            8,
+            14,
+            118,
+            125,
+            126,
+            127
+          ]
+        },
+        "max_binary_pep_bounds": [
+          0.21799411647765918,
+          0.21799620600516825
+        ],
+        "mean_mask_zzb_samples_squared": 0.020716765782144212,
+        "max_mask_zzb_samples_squared": 0.098993872771052,
+        "lookup_max_absolute_error_samples_squared": 6.225358215039556e-10,
+        "gauss_audit_max_discrepancy_samples_squared": 7.480127628411992e-15,
+        "screening": {
+          "masks": 495,
+          "mean_outlier_rate": 0.031943951231060606,
+          "max_outlier_rate": 0.36669921875,
+          "selected_survivors": [
+            0,
+            1,
+            8,
+            14,
+            118,
+            125,
+            126,
+            127
+          ]
+        },
+        "screened_mask_confirmation": {
+          "events": 29193,
+          "trials": 80000,
+          "outlier_rate": 0.3649125,
+          "outlier_ci95": [
+            0.36158315071203784,
+            0.36825482199174675
+          ],
+          "rmse_samples": 0.8054893341021128
+        },
+        "uniform_mask_confirmation": {
+          "trials": 253440,
+          "events": 8125,
+          "outlier_rate": 0.03205886994949495,
+          "outlier_stratified_ci95": [
+            0.03138890991108931,
+            0.032728829987900596
+          ],
+          "rmse_samples": 0.6226329061836571
+        }
+      },
+      "robust": {
+        "search_evaluations": 6138,
+        "pilots": [
+          0,
+          17,
+          27,
+          37,
+          46,
+          65,
+          73,
+          81,
+          100,
+          108,
+          120,
+          127
+        ],
+        "spread_worst": 5624.0,
+        "ambiguity_erased": {
+          "lower": 0.7149332300995787,
+          "upper": 0.7149339958320017,
+          "peak_delay": 0.011316299438476562,
+          "peak_survivors": [
+            17,
+            27,
+            37,
+            46,
+            100,
+            108,
+            120,
+            127
+          ]
+        },
+        "max_binary_pep_bounds": [
+          0.009276307440204877,
+          0.009276385607023922
+        ],
+        "mean_mask_zzb_samples_squared": 0.011914451023184017,
+        "max_mask_zzb_samples_squared": 0.021096925976578976,
+        "lookup_max_absolute_error_samples_squared": 2.1989127185761959e-10,
+        "gauss_audit_max_discrepancy_samples_squared": 4.711508960753008e-15,
+        "screening": {
+          "masks": 495,
+          "mean_outlier_rate": 0.003650518860479798,
+          "max_outlier_rate": 0.019287109375,
+          "selected_survivors": [
+            17,
+            27,
+            37,
+            46,
+            100,
+            108,
+            120,
+            127
+          ]
+        },
+        "screened_mask_confirmation": {
+          "events": 1512,
+          "trials": 80000,
+          "outlier_rate": 0.0189,
+          "outlier_ci95": [
+            0.017979234514043686,
+            0.01986696641343521
+          ],
+          "rmse_samples": 0.2731504643517066
+        },
+        "uniform_mask_confirmation": {
+          "trials": 253440,
+          "events": 988,
+          "outlier_rate": 0.003898358585858586,
+          "outlier_stratified_ci95": [
+            0.003655861505464909,
+            0.004140855666252262
+          ],
+          "rmse_samples": 0.3385184509849984
+        }
+      },
+      "mean_mask_zzb": {
+        "search_evaluations": 9366,
+        "search_score_normalized": 6.026727740335008e-07,
+        "pilots": [
+          0,
+          9,
+          18,
+          27,
+          37,
+          47,
+          79,
+          88,
+          98,
+          108,
+          118,
+          127
+        ],
+        "spread_worst": 7068.875,
+        "ambiguity_erased": {
+          "lower": 0.8027108308095519,
+          "upper": 0.8027115128080926,
+          "peak_delay": 0.009606361389160156,
+          "peak_survivors": [
+            0,
+            9,
+            18,
+            27,
+            98,
+            108,
+            118,
+            127
+          ]
+        },
+        "max_binary_pep_bounds": [
+          0.02492219815386746,
+          0.02492239467113421
+        ],
+        "mean_mask_zzb_samples_squared": 0.009874190651438275,
+        "max_mask_zzb_samples_squared": 0.019405304393753597,
+        "lookup_max_absolute_error_samples_squared": 2.0603965408816372e-10,
+        "gauss_audit_max_discrepancy_samples_squared": 4.335073966466041e-15,
+        "screening": {
+          "masks": 495,
+          "mean_outlier_rate": 0.0053676412563131316,
+          "max_outlier_rate": 0.048583984375,
+          "selected_survivors": [
+            0,
+            9,
+            18,
+            27,
+            98,
+            108,
+            118,
+            127
+          ]
+        },
+        "screened_mask_confirmation": {
+          "events": 3849,
+          "trials": 80000,
+          "outlier_rate": 0.0481125,
+          "outlier_ci95": [
+            0.04665113025892145,
+            0.049617265337869476
+          ],
+          "rmse_samples": 0.32039405099335005
+        },
+        "uniform_mask_confirmation": {
+          "trials": 253440,
+          "events": 1367,
+          "outlier_rate": 0.005393781565656565,
+          "outlier_stratified_ci95": [
+            0.005109137419167998,
+            0.005678425712145133
+          ],
+          "rmse_samples": 0.2819606986492895
+        }
+      },
+      "max_mask_zzb": {
+        "search_evaluations": 7987,
+        "search_score_normalized": 9.196722944778459e-07,
+        "pilots": [
+          0,
+          8,
+          22,
+          31,
+          40,
+          50,
+          87,
+          94,
+          102,
+          111,
+          118,
+          127
+        ],
+        "spread_worst": 6852.875,
+        "ambiguity_erased": {
+          "lower": 0.7993848100204752,
+          "upper": 0.7993854948566222,
+          "peak_delay": 0.009459495544433594,
+          "peak_survivors": [
+            0,
+            8,
+            22,
+            94,
+            102,
+            111,
+            118,
+            127
+          ]
+        },
+        "max_binary_pep_bounds": [
+          0.023983101514423434,
+          0.023983290964164475
+        ],
+        "mean_mask_zzb_samples_squared": 0.010489054591812574,
+        "max_mask_zzb_samples_squared": 0.01506791079132232,
+        "lookup_max_absolute_error_samples_squared": 1.4661234899737696e-10,
+        "gauss_audit_max_discrepancy_samples_squared": 4.416605969836951e-15,
+        "screening": {
+          "masks": 495,
+          "mean_outlier_rate": 0.006930881076388889,
+          "max_outlier_rate": 0.0465087890625,
+          "selected_survivors": [
+            0,
+            8,
+            22,
+            94,
+            102,
+            111,
+            118,
+            127
+          ]
+        },
+        "screened_mask_confirmation": {
+          "events": 3666,
+          "trials": 80000,
+          "outlier_rate": 0.045825,
+          "outlier_ci95": [
+            0.044397678438865426,
+            0.047295936830803506
+          ],
+          "rmse_samples": 0.33431114362155606
+        },
+        "uniform_mask_confirmation": {
+          "trials": 253440,
+          "events": 1809,
+          "outlier_rate": 0.007137784090909091,
+          "outlier_stratified_ci95": [
+            0.0068107905026777125,
+            0.00746477767914047
+          ],
+          "rmse_samples": 0.3151899517858507
+        }
+      }
+    }
+  },
+  "3": {
+    "settings": {
+      "n_tones": 128,
+      "pilot_count": 12,
+      "delay_window_samples": 12,
+      "outlier_samples": 1,
+      "fit_snr_db": 4.0,
+      "snr_db": [
+        0.0,
+        2.0,
+        4.0,
+        6.0
+      ],
+      "min_spread_ratio": 0.95,
+      "restarts": 7,
+      "proposals_per_restart": 2200,
+      "design_grid": 321,
+      "zzb_grid": 129,
+      "certificate_grid": 16385,
+      "screen_trials": 8192,
+      "screen_grid": 129,
+      "confirm_trials": 80000,
+      "estimator_grid": 385,
+      "channel_trials": 80000,
+      "interference_to_pilot_db": 12.0,
+      "interferer_bandwidth_bins": 16.0,
+      "erasure_width_bins": 24.0,
+      "echo_power_db": -12.0,
+      "echo_delay_samples": [
+        1.5,
+        3.0
+      ]
+    },
+    "erasures": 3,
+    "spread_floor": 7538.7777777777765,
+    "lookup_size": 32768,
+    "audit_grid": 513,
+    "audit_comparison_grid": 1025,
+    "uniform_trials_per_mask": 512,
+    "methods": {
+      "uniform": {
+        "search_evaluations": null,
+        "pilots": [
+          0,
+          12,
+          23,
+          35,
+          46,
+          58,
+          69,
+          81,
+          92,
+          104,
+          115,
+          127
+        ],
+        "spread_worst": 7935.555555555555,
+        "ambiguity_erased": {
+          "lower": 0.9942723154666674,
+          "upper": 0.9942728660680346,
+          "peak_delay": 0.08660602569580078,
+          "peak_survivors": [
+            0,
+            23,
+            46,
+            58,
+            69,
+            81,
+            92,
+            104,
+            127
+          ]
+        },
+        "max_binary_pep_bounds": [
+          0.3610049504105218,
+          0.3610113535786508
+        ],
+        "mean_mask_zzb_samples_squared": 0.09206063485622834,
+        "max_mask_zzb_samples_squared": 0.11894278464974901,
+        "lookup_max_absolute_error_samples_squared": 3.215849808668736e-10,
+        "gauss_audit_max_discrepancy_samples_squared": 3.019570704587693e-12,
+        "screening": {
+          "masks": 220,
+          "mean_outlier_rate": 0.053363037109375,
+          "max_outlier_rate": 0.0609130859375,
+          "selected_survivors": [
+            0,
+            23,
+            46,
+            69,
+            81,
+            92,
+            104,
+            115,
+            127
+          ]
+        },
+        "screened_mask_confirmation": {
+          "events": 4900,
+          "trials": 80000,
+          "outlier_rate": 0.06125,
+          "outlier_ci95": [
+            0.05960935559835373,
+            0.06293277837988646
+          ],
+          "rmse_samples": 2.7320400232564674
+        },
+        "uniform_mask_confirmation": {
+          "trials": 112640,
+          "events": 6200,
+          "outlier_rate": 0.05504261363636364,
+          "outlier_stratified_ci95": [
+            0.05371060551953541,
+            0.05637462175319187
+          ],
+          "rmse_samples": 2.598905616684633
+        }
+      },
+      "nominal": {
+        "search_evaluations": 6856,
+        "pilots": [
+          0,
+          10,
+          34,
+          40,
+          49,
+          57,
+          75,
+          92,
+          100,
+          108,
+          119,
+          127
+        ],
+        "spread_worst": 7844.888888888889,
+        "ambiguity_erased": {
+          "lower": 0.6570696158989057,
+          "upper": 0.657070449064049,
+          "peak_delay": 0.055019378662109375,
+          "peak_survivors": [
+            0,
+            34,
+            40,
+            49,
+            57,
+            75,
+            92,
+            108,
+            127
+          ]
+        },
+        "max_binary_pep_bounds": [
+          0.0030567232849670707,
+          0.0030567539167323044
+        ],
+        "mean_mask_zzb_samples_squared": 0.0075371463590323705,
+        "max_mask_zzb_samples_squared": 0.011733417791072868,
+        "lookup_max_absolute_error_samples_squared": 1.2312455915930443e-10,
+        "gauss_audit_max_discrepancy_samples_squared": 4.130376596300778e-15,
+        "screening": {
+          "masks": 220,
+          "mean_outlier_rate": 0.0011430220170454545,
+          "max_outlier_rate": 0.00390625,
+          "selected_survivors": [
+            0,
+            10,
+            34,
+            40,
+            92,
+            100,
+            108,
+            119,
+            127
+          ]
+        },
+        "screened_mask_confirmation": {
+          "events": 277,
+          "trials": 80000,
+          "outlier_rate": 0.0034625,
+          "outlier_ci95": [
+            0.0030786065934997713,
+            0.0038940768258060926
+          ],
+          "rmse_samples": 0.1673012446247476
+        },
+        "uniform_mask_confirmation": {
+          "trials": 112640,
+          "events": 153,
+          "outlier_rate": 0.001358309659090909,
+          "outlier_stratified_ci95": [
+            0.0011432610435215625,
+            0.0015733582746602557
+          ],
+          "rmse_samples": 0.21084850084657966
+        }
+      },
+      "zzb": {
+        "search_evaluations": 14155,
+        "pilots": [
+          0,
+          1,
+          7,
+          13,
+          30,
+          57,
+          85,
+          106,
+          117,
+          122,
+          126,
+          127
+        ],
+        "spread_worst": 15236.0,
+        "ambiguity_erased": {
+          "lower": 0.9355398936209767,
+          "upper": 0.9355404787886219,
+          "peak_delay": 0.008609771728515625,
+          "peak_survivors": [
+            0,
+            1,
+            7,
+            13,
+            106,
+            117,
+            122,
+            126,
+            127
+          ]
+        },
+        "max_binary_pep_bounds": [
+          0.11645942497283727,
+          0.11646048406514033
+        ],
+        "mean_mask_zzb_samples_squared": 0.009651970760533138,
+        "max_mask_zzb_samples_squared": 0.039342594446754406,
+        "lookup_max_absolute_error_samples_squared": 2.980683824760355e-10,
+        "gauss_audit_max_discrepancy_samples_squared": 4.621303340002214e-15,
+        "screening": {
+          "masks": 220,
+          "mean_outlier_rate": 0.01546630859375,
+          "max_outlier_rate": 0.2061767578125,
+          "selected_survivors": [
+            0,
+            1,
+            7,
+            13,
+            106,
+            117,
+            122,
+            126,
+            127
+          ]
+        },
+        "screened_mask_confirmation": {
+          "events": 16631,
+          "trials": 80000,
+          "outlier_rate": 0.2078875,
+          "outlier_ci95": [
+            0.2050895883481127,
+            0.2107134637583687
+          ],
+          "rmse_samples": 0.5405110916317395
+        },
+        "uniform_mask_confirmation": {
+          "trials": 112640,
+          "events": 1763,
+          "outlier_rate": 0.015651633522727273,
+          "outlier_stratified_ci95": [
+            0.014938856677476485,
+            0.01636441036797806
+          ],
+          "rmse_samples": 0.37335493231730355
+        }
+      },
+      "robust": {
+        "search_evaluations": 7269,
+        "pilots": [
+          0,
+          9,
+          28,
+          41,
+          48,
+          61,
+          69,
+          78,
+          101,
+          107,
+          118,
+          127
+        ],
+        "spread_worst": 7754.0,
+        "ambiguity_erased": {
+          "lower": 0.5848910473702305,
+          "upper": 0.5848919833520894,
+          "peak_delay": 0.017652511596679688,
+          "peak_survivors": [
+            0,
+            9,
+            48,
+            61,
+            69,
+            101,
+            107,
+            118,
+            127
+          ]
+        },
+        "max_binary_pep_bounds": [
+          0.0012960131654253834,
+          0.0012960274243438903
+        ],
+        "mean_mask_zzb_samples_squared": 0.007589489309957847,
+        "max_mask_zzb_samples_squared": 0.01183163810396983,
+        "lookup_max_absolute_error_samples_squared": 8.546213216276133e-11,
+        "gauss_audit_max_discrepancy_samples_squared": 4.173744683200198e-15,
+        "screening": {
+          "masks": 220,
+          "mean_outlier_rate": 0.0012251420454545455,
+          "max_outlier_rate": 0.0030517578125,
+          "selected_survivors": [
+            0,
+            9,
+            28,
+            41,
+            48,
+            101,
+            107,
+            118,
+            127
+          ]
+        },
+        "screened_mask_confirmation": {
+          "events": 190,
+          "trials": 80000,
+          "outlier_rate": 0.002375,
+          "outlier_ci95": [
+            0.0020607550313473623,
+            0.0027370328226054216
+          ],
+          "rmse_samples": 0.16797211980105065
+        },
+        "uniform_mask_confirmation": {
+          "trials": 112640,
+          "events": 126,
+          "outlier_rate": 0.0011186079545454546,
+          "outlier_stratified_ci95": [
+            0.0009234084425509412,
+            0.001313807466539968
+          ],
+          "rmse_samples": 0.19585682339026764
+        }
+      },
+      "mean_mask_zzb": {
+        "search_evaluations": 12286,
+        "search_score_normalized": 3.866125218671977e-07,
+        "pilots": [
+          0,
+          8,
+          18,
+          28,
+          38,
+          48,
+          58,
+          92,
+          102,
+          111,
+          120,
+          127
+        ],
+        "spread_worst": 10078.222222222223,
+        "ambiguity_erased": {
+          "lower": 0.7933255329807483,
+          "upper": 0.7933262230475454,
+          "peak_delay": 0.09375,
+          "peak_survivors": [
+            8,
+            18,
+            28,
+            38,
+            48,
+            58,
+            92,
+            102,
+            111
+          ]
+        },
+        "max_binary_pep_bounds": [
+          0.01647854413011929,
+          0.016478689524020384
+        ],
+        "mean_mask_zzb_samples_squared": 0.006334259517113612,
+        "max_mask_zzb_samples_squared": 0.009196229482445988,
+        "lookup_max_absolute_error_samples_squared": 6.480649957646412e-11,
+        "gauss_audit_max_discrepancy_samples_squared": 3.8077180297690916e-15,
+        "screening": {
+          "masks": 220,
+          "mean_outlier_rate": 0.0018510298295454546,
+          "max_outlier_rate": 0.0166015625,
+          "selected_survivors": [
+            0,
+            8,
+            18,
+            28,
+            38,
+            102,
+            111,
+            120,
+            127
+          ]
+        },
+        "screened_mask_confirmation": {
+          "events": 1348,
+          "trials": 80000,
+          "outlier_rate": 0.01685,
+          "outlier_ci95": [
+            0.01598102525853754,
+            0.01776537253425279
+          ],
+          "rmse_samples": 0.20098851599907455
+        },
+        "uniform_mask_confirmation": {
+          "trials": 112640,
+          "events": 219,
+          "outlier_rate": 0.0019442471590909091,
+          "outlier_stratified_ci95": [
+            0.001687470417311636,
+            0.002201023900870182
+          ],
+          "rmse_samples": 0.15754041332551233
+        }
+      },
+      "max_mask_zzb": {
+        "search_evaluations": 11865,
+        "search_score_normalized": 5.310661471843673e-07,
+        "pilots": [
+          0,
+          9,
+          18,
+          26,
+          38,
+          48,
+          80,
+          92,
+          99,
+          113,
+          121,
+          127
+        ],
+        "spread_worst": 10816.222222222223,
+        "ambiguity_erased": {
+          "lower": 0.7498029677454596,
+          "upper": 0.749803697867378,
+          "peak_delay": 0.009637832641601562,
+          "peak_survivors": [
+            0,
+            9,
+            18,
+            26,
+            92,
+            99,
+            113,
+            121,
+            127
+          ]
+        },
+        "max_binary_pep_bounds": [
+          0.009511200957421983,
+          0.009511287647405204
+        ],
+        "mean_mask_zzb_samples_squared": 0.006592460361120618,
+        "max_mask_zzb_samples_squared": 0.008700987707748622,
+        "lookup_max_absolute_error_samples_squared": 7.642712157585052e-11,
+        "gauss_audit_max_discrepancy_samples_squared": 3.74873743158588e-15,
+        "screening": {
+          "masks": 220,
+          "mean_outlier_rate": 0.0022100275213068183,
+          "max_outlier_rate": 0.0185546875,
+          "selected_survivors": [
+            0,
+            9,
+            18,
+            26,
+            92,
+            99,
+            113,
+            121,
+            127
+          ]
+        },
+        "screened_mask_confirmation": {
+          "events": 1522,
+          "trials": 80000,
+          "outlier_rate": 0.019025,
+          "outlier_ci95": [
+            0.01810117470832692,
+            0.01999501421516957
+          ],
+          "rmse_samples": 0.20671916337845014
+        },
+        "uniform_mask_confirmation": {
+          "trials": 112640,
+          "events": 305,
+          "outlier_rate": 0.0027077414772727275,
+          "outlier_stratified_ci95": [
+            0.002404517278950367,
+            0.003010965675595088
+          ],
+          "rmse_samples": 0.20508854277955452
+        }
+      }
+    }
+  }
+}

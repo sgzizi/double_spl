@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+.ruff_cache/
+paper/figures/
+paper/numbers.tex
+paper/table_*.tex
+paper/supplement_layouts.tex
