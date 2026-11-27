@@ -123,7 +123,8 @@ def receiver_figure(snr, physical):
                       hatch=None if method == "nominal" else "///", edgecolor=COLORS[method],
                       alpha=0.92 if method == "nominal" else 0.82,
                       label=STYLES[method][0] if idx == 0 else None,
-                      yerr=[[percent - lo], [hi - percent]], error_kw={"lw": 0.75, "capsize": 2})
+                      yerr=[[percent - lo], [hi - percent]],
+                      error_kw={"ecolor": "black", "lw": 0.78, "capsize": 2, "capthick": 0.78})
             right.text(idx + offset, hi + 0.027, f"{percent:.3f}", ha="center", va="bottom", fontsize=6.4)
     right.set(xticks=(0, 1), xticklabels=("One band", "Two bands"), ylim=(0, 0.74),
               yticks=(0.0, 0.2, 0.4, 0.6), ylabel="Large-error rate at 4 dB (%)",
@@ -154,7 +155,7 @@ def thresholds_figure(data):
     export(fig, "threshold_tail")
 
 
-def latex_results(baselines, density, study, physical, snr, benchmark, all_masks):
+def latex_results(baselines, density, study, physical, snr, benchmark, all_masks, detector):
     labels = {"uniform": "Uniform", "nominal": "Intact PSL", "zzb": "Intact ZZB",
               "mean_mask_zzb": "Mean-erasure ZZB", "max_mask_zzb": "Max-erasure ZZB",
               "robust": r"\textbf{Proposed}"}
@@ -197,6 +198,19 @@ def latex_results(baselines, density, study, physical, snr, benchmark, all_masks
         rows.append(f"{label} & {quantiles['p95'] * 100:.3f} & {quantiles['p99'] * 100:.3f} & "
                     f"{confirmed * 100:.3f}" + r" \\")
     (PAPER / "table_masks.tex").write_text("\n".join([*rows, r"\bottomrule"]) + "\n")
+
+    rows = []
+    for case in detector["cases"]:
+        for echo, modes in case["by_echo_power_db"].items():
+            for target, mode in (("0.5", "energy_0p5pct"), ("5", "energy_5pct")):
+                nominal = modes[mode]["nominal"]
+                proposed = modes[mode]["robust"]
+                interval = nominal["proposed_vs_this_method"]["paired_difference_ci95_wald"]
+                low, high = (100 * bound for bound in interval)
+                rows.append(f"{case['interferer_count']} & ${echo}$ & {target} & "
+                            f"{100 * nominal['outlier_rate']:.3f} & {100 * proposed['outlier_rate']:.3f} & "
+                            f"$[{low:.3f},{high:.3f}]$" + r" \\")
+    (PAPER / "table_detector.tex").write_text("\n".join([*rows, r"\bottomrule"]) + "\n")
 
     nominal_upper = methods["nominal"]["ambiguity_erased"]["upper"]
     robust_upper = methods["robust"]["ambiguity_erased"]["upper"]
@@ -261,7 +275,8 @@ def main():
     ambiguity_figure(study)
     receiver_figure(snr, physical)
     thresholds_figure(load("threshold_sensitivity.json"))
-    latex_results(baselines, density, study, physical, snr, benchmark, load("all_masks.json"))
+    latex_results(baselines, density, study, physical, snr, benchmark, load("all_masks.json"),
+                  load("detector_study.json"))
 
 
 if __name__ == "__main__":
